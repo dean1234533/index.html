@@ -3,6 +3,9 @@
 # Cloudflare Pages requires functions/ to be outside pages_build_output_dir
 set -e
 
+# Keep regenerated static pages aligned with the approved shared design.
+python3 apply_sport_design.py
+
 # Build the React fitness tools hub
 echo "Building fitness tools hub..."
 cd "fitness tool hub"

@@ -6,14 +6,18 @@
     "stack": [
       "HTML",
       "CSS",
-      "JavaScript"
+      "JavaScript",
+      "React"
     ]
   },
   "sources": {
     "tokens": [
       "Styles/index.css",
       "Styles/db.css",
-      "Styles/navbar.css"
+      "Styles/navbar.css",
+      "Styles/homepage-sport.css",
+      "Styles/sport-system.css",
+      "fitness tool hub/src/index.css"
     ],
     "components": [],
     "assets": [],
@@ -21,8 +25,18 @@
   },
   "design": {
     "colorMode": "unknown",
-    "colors": {},
-    "typography": {},
+    "colors": {
+      "background": "#101010",
+      "surface": "#181818",
+      "paper": "#f4f4ef",
+      "ink": "#151515",
+      "brand": "#b30018",
+      "accentOnDark": "#ff4652"
+    },
+    "typography": {
+      "display": "Barlow Condensed 700",
+      "body": "Inter 400\u2013700"
+    },
     "spacing": {},
     "radius": {},
     "shadows": {},
@@ -75,8 +89,330 @@
       "date": "2026-10-26",
       "scope": "Fitness tool directory badges",
       "choice": "Match app.dbworkouts.co.uk: reuse its Discover more tools heading, horizontal badge cards, arrow and pause controls, swipe and reduced motion. Preserve eight unique directory links."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Homepage sports brand direction",
+      "choice": "User selected high-end sports brand: bold, sharp and energetic. Black, crisp off-white and brand red; Barlow Condensed uppercase display with Inter body text; full-bleed responsive training video hero with text and buttons overlaid, dark shading, a poster fallback, a pause/play control and reduced-motion support; real training photography; photo-led services immediately after hero; squared controls, flat surfaces, static proof, manual reviews. Retain business information, prices and enquiry integrations."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Homepage image layout",
+      "choice": "User prefers the original continuous horizontal photo carousel and dislikes stacked image layouts. Restore the full original gallery and its scrolling animation across desktop and mobile. Keep the new photo-led training options horizontally scrollable on mobile. Preserve the full-background video hero."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Homepage buttons and links",
+      "choice": "User requested removal of all decorative arrows. Use plain text on calls to action and service links, and Previous/Next text on review navigation."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Homepage button interactions and hero",
+      "choice": "User requested effects on all buttons and removal of the video pause button. Add hover lift and brightening, pressed feedback, keyboard focus rings, disabled-state and reduced-motion support. Background video autoplays without a visible pause control; reduced motion retains the poster."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Homepage button contrast",
+      "choice": "Remove whole-button brightness filters. Set explicit text/background pairs for normal, hover and active states, including review controls, red booking buttons, secondary actions and mobile contact buttons. Keep lift, press and focus effects. Browser audit checked 31 text controls in normal and hover states with no contrast ratio below 4.5:1."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Bottom contact section",
+      "choice": "User rejected the large red Your move section. Replace it with a compact dark contact section: smaller heading, copy on the left, clear booking and WhatsApp actions on the right, and red limited to the primary button. Remove duplicate trust strip."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Bottom contact section revision",
+      "choice": "The user found the plain dark version bland. Use full-width original outdoor training photography with a dark overlay, a bold white Let\u2019s get you moving heading, a small red accent and booking/WhatsApp buttons over the image. Preserve explicit readable button colours and existing button effects. Keep the original scrolling gallery and background-video hero."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Results introduction alignment",
+      "choice": "User liked the overall design but flagged the results heading and experience/personalisation stats positioning. Group them above the photo grid: heading/description left, two compact stats aligned right on desktop; a single horizontal stats row below the heading on mobile. Keep + and % on the same baseline as their values."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "All public website pages and fitness tools",
+      "choice": "Extend the approved homepage sports identity to 224 inner HTML pages and all 12 fitness-tool routes: Barlow Condensed headings, Inter body text, charcoal/off-white/brand red, crisp panels, real training photography, photo-led closing sections, shared navigation, readable button effects and no decorative arrows. Preserve content, pricing, enquiry/checkout destinations, metadata, schemas, calculators, FAQs and carousel behaviour. apply_sport_design.py keeps regenerated static pages consistent and runs from build.sh."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Mobile photography fixes",
+      "choice": "User reported mobile images not displaying properly. Remove fixed-height cropping from service-page mobile hero, session and coach photos; position hero captions below the image; restore coach images hidden at small breakpoints; show Jasmin photos in a large horizontal, keyboard-focusable swipe gallery with contain fitting and matching frames. Correct mismatched intrinsic image dimensions using lib/image-dimensions.json and the existing idempotent design decorator. Preserve the homepage video and original horizontal photo carousel."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Uniform photo carousels",
+      "choice": "User objected to different photo sizes in one carousel. Remove the mixed-proportion Jasmin carousel and show one full-width, uncropped trainer photo instead. Keep landscape training carousels in consistent 16:9 frames on About and Results, matching the approved homepage strip."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Complete responsive review and mobile pricing",
+      "choice": "User rejected narrow mobile pricing cards and requested a full site review. Package cards now use one full-width column below 768px and two columns on tablets through 1199px; remove horizontal pricing carousels, preserve photo carousels. Fill card booking buttons, keep readable feature text, move mobile testimonial controls below full-width review cards, fix small-screen heading and long-link clipping, remove duplicate free-plan hero padding, widen workout form fields and fitness-level choices. Call Dean is immediate telephone; Book a call opens the consultation form. Retain existing form destinations, calculator logic and approved brand."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Distinct Results and Pricing heroes",
+      "choice": "User flagged the reused hero photograph. Results now uses a dedicated proof-led split hero with an existing client\u2019s matched before/after photos and visible labels. Pricing retains its training photograph. Keep the client pair uncropped and equally sized on desktop and mobile."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Compact mobile photo carousels",
+      "choice": "User found the carousel images too large on mobile. Use the same compact 16:9 strip size on Home, About and Results: clamp(112px,32vw,144px) image height below 768px, matching widths and equal frames. Apply the same scale to the About story photo scroller. Preserve desktop image sizes and carousel behaviour."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Unique main-page header photographs",
+      "choice": "User confirmed no reused header photographs, scoped to main pages only. Contact owns the park tennis-court photograph; Pricing retains dumbbell training. Separate existing photographs are assigned to AI plans, online training, pair training, beginner training, mobile training, areas and affected journal headers. Retain the Results before/after pair and existing location-page template photography. Original and optimized copies count as the same photograph. Persist generated-page assignments in apply_sport_design.py."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Mobile benefits and pricing comparison",
+      "choice": "Use full-width open benefit rows with aligned icons, readable Inter text and restrained separators instead of deeply padded nested cards. Apply to Pricing and the free-workout benefits list; improve mobile session-step text across service/location pages. On phones, each comparison feature keeps its two named choices together in a full-width panel; no horizontal table scrolling. Preserve the semantic table and desktop comparison. Derive mobile labels from table headings in the design decorator."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Pricing mobile hero crop",
+      "choice": "User reported that the pricing hero image did not show properly on mobile. Retain the unique dumbbell-training background photograph and overlaid copy. On phones, focus the photograph at 75% horizontally so the foreground client\u2019s head stays in frame, and replace the desktop horizontal shading with vertical shading that reveals the upper photograph and darkens behind the copy/buttons. Keep the desktop crop unchanged."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Results mobile opening matches supplied screenshot",
+      "choice": "Use IMG_2337.PNG as the mobile Results reference. Hide breadcrumb and eyebrow below 768px, start the Client Results heading 32px below the navigation, retain the introduction, show two full-width buttons, then the existing equal before/after pair with a 32px gap. Keep the desktop split hero. At 390px the photo pair starts at about 481px and the hero ends at about 749px, matching the supplied phone composition without the operating-system/browser bars."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Results review slider controls",
+      "choice": "Replace overlapping, unequal side controls with equal-width 48px-high Previous and Next buttons in one row below the review, with a live review count between. Use manual navigation and horizontal swipe; remove autoplay and tiny dot navigation. Keep the selected review through resizing, support keyboard activation, and make inactive review slides inert and hidden to assistive technology. Preserve hover, press and focus feedback without decorative arrows."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Mobile coach introduction on SEO pages",
+      "choice": "User disliked the portrait presentation in Your coach, outdoors. For the 131 shared proof sections using dean-portrait.webp, use a compact uncropped colour portrait beside the kicker and heading on phones, followed by full-width biography, Meet Dean link and separated client quotation. Avoid a large portrait centred between the copy and review. Keep desktop/tablet layouts and other trainer/service images unchanged."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "All white sections across responsive layouts",
+      "choice": "Audit all 225 public static pages; 152 contain white sections. Use two columns for text/photo panels without a quotation, preserving full natural image proportions and bounding image heights. On tablets, coach panels with quotations use copy/photo columns and a full-width quotation below. Phones keep the approved compact Dean portrait introduction; online coach biographies use the same portrait. Jasmin and Jay retain full-frame service photos in a single column on phones. Homepage white service cards use consistent 16:9 photos across all widths. Clip horizontal overflow at the document root to stop fixed navigation widening narrow phone viewports, while retaining intentional photo scrolling. All decorator-managed pages use shared style version 21; homepage uses version 22."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Remove visible breadcrumbs site-wide",
+      "choice": "User does not want Home / page-name breadcrumb trails because the logo already links home. Remove the visible breadcrumb blocks from About, Pricing and Results; apply_sport_design.py strips breadcrumb markup when pages are regenerated. Preserve logo home links and search-engine structured data."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Areas Covered header image replacement",
+      "choice": "User requested a different Areas Covered photograph and rejected homepage imagery. Replace the basketball-court / original training image with the existing tennis-court location photo IMG_7854 3.jpg, which is not used on the homepage or another main-page header. Persist the assignment in the page decorator."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Areas outdoor gym image",
+      "choice": "Latest user correction selects an outdoor gym image. Areas now owns the existing Stratford Park outdoor-fitness photograph IMG_7861 3.jpg; it is absent from the homepage. To keep main-page header photographs distinct, Park Guide now uses a real Victoria Park photograph by Harry Wood, published under CC0 on the OpenStreetMap Wiki. Exact source/license metadata is recorded in pics/image-credits.json. Both assignments persist through regeneration."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Larger WhatsApp controls",
+      "choice": "User found the WhatsApp button too small. Increase the shared floating action from 54px to 72px and its icon to 36px, keeping 24px edge spacing. Increase the mobile contact-bar controls to 52px high across Home and inner pages, with matching bottom space and safe-area allowance. Preserve existing WhatsApp destinations, visibility breakpoints and interaction effects. Shared/home style versions are 23."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Stable page openings across devices",
+      "choice": "User supplied IMG_2339 2.HEIC showing About on a laptop and requested correct initial positioning across all pages. Remove About\u2019s negative portrait offset, keep 32px header clearance and use viewport-aware portrait sizing. On shorter laptops tighten copy spacing, allow sufficient width for booking actions and reduce stat padding so the hero/stat strip fits; phones have explicit top clearance. Render About\u2019s final stat values immediately. Put the Programs title before its existing page-number navigation. Remove the workout generator\u2019s duplicate logo/back-link block, reuse the standard tool-header spacing and show hero text/initial form immediately. Keep macro hero in its final position on first paint. Preserve photo choices, mobile Results reference layout, video background, carousel behaviour, calculators and form logic. Shared static styles now use version 24; Home remains version 23."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Know Your Numbers photo-led tool cards",
+      "choice": "User explicitly requested realistic made-up images instead of icons. Generate eight distinct photoreal editorial still-life photographs with the built-in image tool: balanced meal/kitchen scale, bathroom scale/tape, protein foods, smartwatch/dumbbell, body-fat caliper, water bottle/glass, weighted barbell and running shoes/stopwatch. Illustrative scenes contain no clients or claimed results. Use matching charcoal/red styling and uncropped 3:2 frames, four columns on desktop and two on phones/tablets below 860px. Preserve every calculator label, accessible link name and destination. Optimize as 960\u00d7640 WebP assets; retain lazy loading, focus, press and reduced-motion behaviour. Generation briefs saved beside the eight assets in pics/tools. Homepage CSS version 25."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Larger, sharp shared header logo",
+      "choice": "User found the logo small. Enlarge the shared mark from 56px to 72px on Home, all inner pages and tool routes, keeping the 88px navigation height. Tighten tool-navigation gaps/padding on phones to preserve menu fit. Provide a 320px WebP derivative of the existing original logo through srcset/sizes for high-density screens; retain the existing artwork and original source. The design decorator maintains header image sizing and srcset when pages regenerate."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Single-line mobile homepage trust strip",
+      "choice": "User requests REPs Level 3 Certified, Qualified Since 2019 and Outdoor PT Specialist on one mobile line. Preserve all wording and keep decorative icons inline. Use a non-wrapping flex row, compact icon/gap sizing and responsive type; below 360px allow modest extra horizontal space within the viewport. No clipping or horizontal scrolling. Homepage CSS version 27, shared static stylesheet version 26."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "3D brand logo",
+      "choice": "User explicitly requested a 3D logo. Use built-in image_gen to restyle the original transparent logo as a raised red-enamel/black-metal badge with silver bevelled D, raised red B, the original dumbbell arm, DB\u2019s lettering and red star. Preserve the original logo.png. Store the transparent high-resolution PNG and exact generation brief in pics/branding; serve 160/320px transparent WebP derivatives in static headers/footers and the 320px public asset in tool navigation/footer. Keep the existing 72px header mark and 88px navigation height. The decorator maintains all visible brand logo sources and responsive header sizing on regeneration."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Cleaner 3D logo perimeter",
+      "choice": "User likes the 3D logo but dislikes the lines around its edges. Refine only the outer shield treatment with the built-in image tool: remove fine parallel contour/pinstripe lines and use one smooth dark-metal rim. Preserve the raised lettering, red enamel, arm/dumbbell, DB\u2019s text, star and transparent background. Install the clean version in static and tool headers/footers; retain earlier versions. Full PNG and edit prompt are pics/branding/logo-3d-clean.png and logo-3d-clean-prompt.json. No website card/border styling was changed for this request."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Matte 3D logo interaction",
+      "choice": "Matte shield perimeter removes specular glare. Add a restrained hover lift, tilt and scale to the existing header brand image across main, SEO and tool pages. Keep layout fixed, no glow or glare, keyboard focus response, press feedback and reduced-motion override."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Header wordmark",
+      "choice": "DB\u2019s Workouts beside the shield uses bold italic Barlow Condensed 800, uppercase at 24px (22px below 360px). Apply consistently to main, SEO and tools navigation, retaining 72px shield, hover effect and existing header height."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Subtle 3D buttons",
+      "choice": "Boxed actions use a restrained inset top edge, 3px dark base and soft shadow. Hover lifts 1px; active depresses 2px and reduces the base to 1px. Preserve explicit readable colours, square shapes, focus outlines, layout and reduced-motion support across main, SEO and tools pages."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Tools badges removed",
+      "choice": "Remove directory badge carousels and promotional header/trust/status pills across all 12 tool routes. Remove server badge injection and badge-carousel CSS/JS includes. Preserve calculator data labels, progress controls, tool names, metadata, links and calculations."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Website image compression",
+      "choice": "Processed all 97 published raster source assets (main site and tools public assets). 56 reduced, total 58,847,393 to 46,765,835 bytes (20.5% saving). Preserve dimensions, filenames and links. PNG/WebP optimized losslessly with exact RGBA checks; JPEG quality ceiling 85 and progressive encoding. Original backups and detailed report on external drive under dbworkouts-site-redesign/image-compression-20261125. Excluded archived projects and social exports."
+    },
+    {
+      "date": "2026-11-25",
+      "scope": "Premium fitness tools, all 12 routes",
+      "choice": "Reuse approved sports tokens and existing compressed tool/training photographs. Shared compact ToolHero; spacious charcoal form workspaces; warm off-white result summaries with large tabular figures and plain explanations; remove decorative arbitrary metric progress bars. Photo-led tool directory with search/filter preserved. Align and compact mobile fields, retain raised CTAs, keyboard focus, validation and reduced motion. No promotional badges. Existing formulae, pricing/booking links and SEO metadata preserved. New ToolHero and tool-visuals helpers keep every route consistent."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Navigation dropdown transitions",
+      "choice": "Share native-details animation logic between static navigation and React tools menu. Open with 220ms fade/6px slide; close in 160ms; inline mobile submenus expand/collapse height. Add restrained link hover and mobile drawer transitions. Preserve reduced motion, Escape/focus return, inert closing panels, rapid-toggle cancellation, body scroll restoration and route-change closure. Static nav CSS/module references version 2; generator preserves module loading."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Mobile menu screenshot correction",
+      "choice": "Remove inherited 24px desktop gaps on mobile; prevent direct flex children (including expanded details) from shrinking; use readable 15px links in compact 50px rows. Preserve existing menu animations, safe-area/Safari bottom room, desktop spacing and booking CTA. Shared nav stylesheet version 7. Verified 36 states across home/About, six viewport sizes and collapsed/More/Training menus: no overlaps, viewport overflow or unreachable booking CTA."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Recessed navigation",
+      "choice": "User requested indented navigation. Add restrained inset shadows to the header, dark recessed desktop link tray, mobile panel and menu toggle; preserve 88px header, compact mobile rows, dropdown effects and readable text. Apply to static and tools navigation. Static nav stylesheet version 8. Verified 12 layouts across home/About/TDEE at 320/390/1100/1440px with no overlap or horizontal overflow; review and tools build pass."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Stronger recessed navigation",
+      "choice": "User found the initial inset effect indistinguishable. Increase contrast with a #272727 charcoal surround, #080808 desktop tray and stronger pressed-in edge shadows. Mobile links have individual #101010 inset surfaces with 6px separation, preserving 50px touch targets and scroll reachability. Apply to static and tools navigation; stylesheet version 9."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "3D header wordmark",
+      "choice": "Keep DB\u2019s Workouts as accessible bold italic live text, adding a solid silver/charcoal extruded edge with a soft cast shadow. Match static and tools headers without resizing the lettering or changing the shield. Shared navigation CSS version 10. Eight layouts at 320/390/1100/1440px verified: no clipping/overflow; production tools build and CSS review pass."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Engraved header wordmark",
+      "choice": "User replaced raised 3D DB\u2019s Workouts lettering with an inset/engraved treatment. Remove the diagonal extrusion and cast shadow; use readable silver-grey faces, a dark upper cut and a restrained light lower bevel. Preserve approved font, dimensions and live text. Static CSS version 11."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Deeply engraved wordmark",
+      "choice": "User still could not see the text indentation. Replace the outside text shadows with an SVG filter that draws dark cut shadows and a bright lower bevel inside the live text glyphs. Silver face retained for readability. Inline zero-size absolute filter definitions shared by static navigation generator and React tools component, exactly one per page. Static CSS version 12; 224 pages verified, generator idempotent, eight main/tools layouts pass, lint/typecheck/build/prerenders pass."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Mobile menu bottom gap",
+      "choice": "User flagged excess blank space below booking CTA. Replace the 120px toolbar allowance with 20px plus env(safe-area-inset-bottom). Preserve panel scrolling and touch targets. Shared nav CSS version 13. Verified 24 menu states across home/About and four device sizes; bottom gap 21px including border, no overflow and CTA reachable."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Photo-carousel loading",
+      "choice": "Fix Home/About/Results photo strips: use responsive 320/480px WebP variants and optimized master fallbacks; fetch all strip photos eagerly at low priority instead of waiting for off-screen transformed items to be lazy-loaded. Pause animation only until all photos decode, retaining original order, compact mobile dimensions, manual hover pause, reduced motion and original lightbox destinations. lib/carousel_images.py keeps regenerated pages aligned. Home gallery mobile payload 312588\u2192215622 bytes; About 1079629\u2192193092; Results 1120508\u2192194760. Local Fast 4G mobile test loaded all nine Home photos before scrolling, last image response at 1057ms."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Google Maps loading",
+      "choice": "Start Home/Contact Google maps eagerly rather than waiting for scroll; preconnect Google and Maps static resources. Replace the old maps.google.com redirect URLs with the exact final Google embed addresses verified in browser, preserving Stratford z11 and Barley Lane Park z12. prepare_map_loading keeps regeneration idempotent. Start hero video at DOM readiness so external iframe load cannot delay it; only close nav on persisted pageshow (BFCache restore), since initial setup already closes it. Main navigation module version 7. Both direct embeds return HTTP 200 without a redirect."
+    },
+    {
+      "date": "2026-11-26",
+      "scope": "Complete technical SEO audit",
+      "choice": "Audited 225 static and 12 built tools pages; 214 indexable routes, 23 deliberate exclusions. Correct broken schema logos/favicon/social assets, fill missing share tags, distinguish free-plan landing title/schema from its application, align stale experience copy with approved 7+ years, add guide to sitemap, update verified correction dates and shorten two app redirects. Tools now emit route-specific static JSON-LD replaced cleanly by runtime page schema. Remove self-serving LocalBusiness aggregate ratings per Google rules while retaining visible reviews. Final local audit reports zero issues; all 214 live URLs return 200, matching canonicals, one H1 and no indexing blocks. No deployment or Search Console verification performed."
     }
   ],
-  "evidence": [],
+  "evidence": [
+    {
+      "date": "2026-11-25",
+      "checks": "225 HTML pages and 12 tool routes checked at mobile width without horizontal overflow; representative desktop/mobile screenshots; 232 button colour states checked without contrast failures; BMI and full macro wizard exercised; navigation Escape and search filtering verified; tool lint, typecheck and production build passed; 1689 inline scripts and schema blocks parsed. Static-page form actions, links, titles, metadata and structured data compared to the pre-rollout backup.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "15 representative mobile page layouts checked at 320, 390 and 430px; all targeted images loaded, remained visible and retained natural proportions within 1%, without horizontal page overflow. Both Jasmin gallery images decoded and horizontal scroll verified. Corrected 134 intrinsic image dimension mismatches across 132 pages; no missing local image paths found.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/mobile-image-verification.json"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "675 complete HTML page layouts (225 pages at 320, 390 and 768px): no clipped text, unintentional horizontal overflow, narrow phone pricing cards or overflowing card content after fixes. 36 tool layouts checked at the same widths: no clipped text or overflow after widening workout-generator inputs and choices. Review next/previous verified, immediate-call and booking destinations verified, all mobile-bar wording checked, tool lint/typecheck/build passed, 1689 scripts/schema blocks parsed, deterministic review errors/warnings resolved.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/mobile-full-review/"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "22 main-page photographic headers checked in the browser at 390px: images loaded, distinct original photographs, no horizontal overflow. Pricing, free-workout benefits and a shared location-session layout checked at 320, 390, 430, 768 and 1440px: no clipped targeted items or page overflow; 16 comparison labels present. Mobile benefits and comparison inspected visually. Decorator run twice to confirm idempotence. External drive disconnected; screenshots inspected directly in memory."
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Results hero screenshot visually compared to user reference at 390px. At 320, 390, 430, 768 and 1440px: no horizontal page overflow or clipped hero buttons; both images loaded; original enquiry/pricing destinations retained; phone-only label removal and desktop two-column layout verified. Decorator idempotent; git diff --check clean.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/results-mobile-reference-match.png"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Review controls exercised at 320, 390, 430, 768 and 1440px: next/previous and wrapping update the correct slide/count, controls sit below the card with equal layout widths and 48px heights, no horizontal overflow. Keyboard Enter and preservation across resizing verified. All 6 script/schema blocks parsed, decorator idempotent, git diff --check clean. HTML review also identifies 6 existing unrelated video/lightbox click-semantics findings.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/review-buttons-after.png"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Visually inspected Stratford mobile coach section before and after. Stratford, Hackney, Ilford and pair training checked at 320, 390, 430, 768 and 1440px: no page/section/heading overflow. Phone portrait retains its natural 599:800 ratio at 88px wide. Shared CSS scopes to 131 sections using this portrait.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/coach-mobile-after.png"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Inventoried all 225 public static pages: 154 white sections on 152 pages. Audited 1520 layouts at 10 widths (320\u20131920px), plus 75 exact-breakpoint layouts, with no white-section overflow, clipped text, missing/distorted photos or contrast failures. 13822 text samples and 1530 image placements checked in the main audit. Inspected screenshots for Dean, Jasmin, Jay, online coaching, homepage and About. All 12 tool routes checked at 320/768/1440px: no white sections or detected issues. Fixed viewport scaling confirmed on 20 affected location pages at 320/390px (40 checks). Homepage photos retain 16:9 proportions and phone horizontal scrolling. Both stylesheet reviews have zero errors/warnings, decorator is idempotent and git diff --check is clean.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/white-sections"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Parsed all 225 public HTML pages: no visible breadcrumb containers remain. Confirmed the three affected primary-brand links still point to /. Structured data on all three pages parses; decorator second run updates zero pages; git diff --check clean."
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Replacement image loaded in browser at 320, 390, 768 and 1440px without page overflow. Verified 896\u00d7504 source dimensions, homepage has no copy of this photograph, decorator idempotent and git diff --check clean.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/areas-new-image.png"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Areas and Park Guide image loading and no horizontal overflow verified at 320, 390, 768 and 1440px. Areas desktop screenshot inspected. Decorator idempotent; git diff --check clean.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/areas-outdoor-gym.png"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Areas and Home checked at 320, 390, 768 and 1440px: no horizontal overflow or clipped mobile WhatsApp labels. Floating action measures 72\u00d772px with a 36px icon; phone bar actions measure 52px high with 76px reserved space plus safe area. WhatsApp URLs unchanged. Desktop screenshot inspected."
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Audited all 225 public static pages and 12 tool routes across 9 phone/tablet/laptop/desktop/landscape dimensions: 2133 layouts, zero heading/photo/header overlaps, heading/action overflow or below-fold desktop hero actions at tested regular desktop sizes. Rechecked 168 layouts across changed routes and tools, plus short-laptop About variants; hero and stats fit at 860/1024/1099\u00d7600, 1280\u00d7640/720, 1366\u00d7600, 1440\u00d7810 and 1920\u00d71080. Initial stats show 7/70/12 immediately, and workout hero text is visible immediately. Macro Start Calculator button scrolls to the working form. Tool lint, typecheck, production build and all 12 prerenders passed. Changed inline scripts/schemas parse; decorator idempotent; git diff --check clean.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/opening-layouts"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Inspected all eight generated photographs in a contact sheet and the installed desktop/mobile section. At 320, 390, 430, 600, 768, 844, 860, 900, 1024 and 1440px: all eight photos load, zero icon markup remains, image frames have equal heights and natural 3:2 proportions, labels do not clip, no horizontal page overflow, all eight tool hrefs retained. Stylesheet review reports zero errors/warnings; git diff --check clean.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/tool-photos/"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Shared navigation checked on Home, About, Areas and BMI at 320, 390, 768, 1100, 1280 and 1440px: logo 72\u00d772px, navigation 89px including border, no page overflow or clipped visible controls. At 3\u00d7 density the 320px logo source is selected. Tool production build and all 12 prerenders passed. Trust row checked at 320, 344, 359, 360, 375, 390, 430, 600, 767, 768 and 1440px: all three items remain on one line within their container; original text retained; no page overflow. Mobile screenshot inspected; decorator idempotent and git diff --check clean.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/home-trust-one-line.png"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "3D output inspected against the original; RGBA alpha verified (transparent pixels retained). All public HTML scanned: zero remaining old visible brand-image references, 450 updated logo placements. Home/About/BMI checked at 320, 390, 768 and 1440px: new header/footer assets load, header mark remains 72\u00d772px, header remains 89px including border, no horizontal overflow. Mobile screenshot inspected. Tool lint/typecheck/build and all 12 prerenders passed. Decorator idempotent; git diff --check clean.",
+      "artifacts": "/Volumes/Untitled/Codex/dbworkouts-site-redesign/logo-3d-mobile.png"
+    },
+    {
+      "date": "2026-11-25",
+      "checks": "Refined logo inspected; transparent RGBA retained. Home, About and BMI checked at 320, 390 and 1440px: new assets load, logo remains 72\u00d772px, navigation height remains 89px including border, no page overflow. No old 3D logo image references remain in public HTML. Tool build and 12 prerenders passed; decorator idempotent; git diff --check clean."
+    }
+  ],
   "generatedAt": "2026-10-14T06:24:46.230Z"
 }

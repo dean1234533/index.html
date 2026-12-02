@@ -14,12 +14,12 @@
   <meta property="og:image" content="https://dbworkouts.co.uk/pics/dean-photo-web.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="Styles/db.css?v=10">
   <style>
     html,body{overflow-x:hidden!important}
     @keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-    .about-marquee{display:flex;gap:12px;width:max-content;animation:marquee 70s linear infinite}
+    .about-marquee{display:flex;gap:12px;width:max-content;animation:marquee-pan 60s ease-in-out infinite alternate}
+    @keyframes marquee-pan{from{transform:translateX(0)}to{transform:translateX(min(0px,calc(100vw - 100%)))}}
     @media(hover:hover){.about-marquee:hover{animation-play-state:paused}}
     .about-marquee img{height:clamp(180px,42vw,280px);width:auto;object-fit:cover;border-radius:14px;filter:brightness(.85);transition:filter .3s;flex-shrink:0;display:block}
     .about-marquee img:hover{filter:brightness(1)}
@@ -166,27 +166,32 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/Styles/site-navigation.css?v=1">
-<script defer src="/Script/site-navigation.js?v=1"></script>
+<link rel="stylesheet" href="/Styles/site-navigation.css?v=13">
+<script type="module" src="/Script/site-navigation.js?v=7"></script>
 <link rel="stylesheet" href="/Styles/icons.css?v=2">
+<link id="sport-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link id="sport-design" rel="stylesheet" href="/Styles/sport-system.css?v=31">
+<link rel="stylesheet" href="/Styles/carousel-images.css?v=1">
+<script defer src="/Script/carousel-images.js?v=1"></script>
+<meta property="og:site_name" content="DB&#x27;s Workouts">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="About Dean Burt | East London Personal Trainer">
+<meta name="twitter:description" content="Meet Dean Burt, REPs Level 3 personal trainer in East London and Essex since 2019. His story, qualifications and approach to training.">
+<meta name="twitter:image" content="https://dbworkouts.co.uk/pics/dean-photo-web.jpg">
 </head>
-<body>
+<body class="sport-site sport-about">
 
+<svg class="wordmark-inset-defs" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false"><defs><filter id="db-wordmark-cut" x="-10%" y="-25%" width="120%" height="160%" color-interpolation-filters="sRGB"><feOffset in="SourceAlpha" dx="0.6" dy="1.6" result="cut-offset"/><feGaussianBlur in="cut-offset" stdDeviation="0.35" result="cut-blur"/><feComposite in="SourceAlpha" in2="cut-blur" operator="out" result="cut-edge"/><feFlood flood-color="#000000" flood-opacity="0.95"/><feComposite in2="cut-edge" operator="in" result="cut-shadow"/><feComposite in="cut-shadow" in2="SourceGraphic" operator="over" result="cut-face"/><feOffset in="SourceAlpha" dx="-0.4" dy="-0.9" result="bevel-offset"/><feComposite in="SourceAlpha" in2="bevel-offset" operator="out" result="bevel-edge"/><feFlood flood-color="#ffffff" flood-opacity="0.8"/><feComposite in2="bevel-edge" operator="in" result="bevel-light"/><feComposite in="bevel-light" in2="cut-face" operator="over"/></filter></defs></svg>
 <header class="primary-nav" id="primaryNav">
 <div class="primary-nav-inner">
-<a class="primary-brand" href="/" aria-label="DB's Workouts home"><img src="/pics/optimized/logo-160.webp" alt="" width="56" height="56" decoding="async"><span>DB's Workouts</span></a>
+<a class="primary-brand" href="/" aria-label="DB's Workouts home"><img src="/pics/optimized/logo-3d-matte-160.webp" alt="DB&#x27;s Workouts logo" decoding="async" width="72" height="72" srcset="/pics/optimized/logo-3d-matte-160.webp 160w, /pics/optimized/logo-3d-matte-320.webp 320w" sizes="72px"><span>DB's Workouts</span></a>
 <button class="primary-toggle" id="navigationToggle" type="button" aria-label="Open navigation" aria-controls="navigationPanel" aria-expanded="false"><span></span><span></span><span></span></button>
-<nav class="primary-links" id="navigationPanel" aria-label="Main navigation"><details class="primary-dropdown"><summary>Training<span aria-hidden="true">⌄</span></summary><div class="primary-dropdown-links"><a href="/">One-to-one training</a><a href="/boxing-fitness-east-london">Boxing fitness</a><a href="/female-personal-trainer-east-london">Female personal trainer</a><a href="/weight-loss-personal-trainer-east-london">Weight loss coaching</a><a href="/personal-training-for-beginners-east-london">Training for beginners</a><a href="/mobile-personal-trainer-east-london">Mobile personal training</a><a href="/pair-personal-training-east-london">Pair sessions</a><a href="/mobile-sports-massage-east-london">Mobile sports massage</a><a href="/online-personal-training">Online personal training</a></div></details><a href="/personal-trainer-east-london-areas">Areas</a><a href="/pricing">Pricing</a><a href="/testimonials">Results</a><a href="/about" aria-current="page">About Dean</a><details class="primary-dropdown"><summary>More<span aria-hidden="true">⌄</span></summary><div class="primary-dropdown-links"><a href="/blog">Blog</a><a href="/tools">Free fitness tools</a><a href="https://app.dbworkouts.co.uk/">AI plans</a><a href="/refer-a-friend">Refer a friend</a><a href="/contact">Contact Dean</a></div></details><a class="primary-book" href="/contact">Book free consultation call <span aria-hidden="true">↗</span></a></nav>
+<nav class="primary-links" id="navigationPanel" aria-label="Main navigation"><details class="primary-dropdown"><summary>Training<span aria-hidden="true">⌄</span></summary><div class="primary-dropdown-links"><a href="/">One-to-one training</a><a href="/boxing-fitness-east-london">Boxing fitness</a><a href="/female-personal-trainer-east-london">Female personal trainer</a><a href="/weight-loss-personal-trainer-east-london">Weight loss coaching</a><a href="/personal-training-for-beginners-east-london">Training for beginners</a><a href="/mobile-personal-trainer-east-london">Mobile personal training</a><a href="/pair-personal-training-east-london">Pair sessions</a><a href="/mobile-sports-massage-east-london">Mobile sports massage</a><a href="/online-personal-training">Online personal training</a></div></details><a href="/personal-trainer-east-london-areas">Areas</a><a href="/pricing">Pricing</a><a href="/testimonials">Results</a><a href="/about" aria-current="page">About Dean</a><details class="primary-dropdown"><summary>More<span aria-hidden="true">⌄</span></summary><div class="primary-dropdown-links"><a href="/blog">Blog</a><a href="/tools">Free fitness tools</a><a href="https://app.dbworkouts.co.uk/">AI plans</a><a href="/refer-a-friend">Refer a friend</a><a href="/contact">Contact Dean</a></div></details><a class="primary-book" href="/contact">Book free consultation call</a></nav>
 </div></header>
 
 
 <section class="about-hero">
   <div class="db-container">
-    <div class="db-breadcrumb">
-      <a href="index.html">Home</a>
-      <svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-      <span>About</span>
-    </div>
     <div class="about-hero-grid">
       <div class="about-hero-content" data-reveal>
         <div class="eyebrow">Personal Trainer · East London</div>
@@ -230,9 +235,9 @@
   <div class="db-container">
     <div class="story-grid">
       <div class="story-img-stack" data-reveal>
-        <img class="img-main" src="./pics/IMG_7860 3.jpg" alt="Dean leading a TRX session in East London" loading="lazy">
-        <img class="img-a" src="./pics/IMG_7856 3.jpg" alt="Group lunges in park" loading="lazy">
-        <img class="img-b" src="./pics/IMG_7858 3.jpg" alt="Boxing training session" loading="lazy">
+        <img class="img-main" src="./pics/IMG_7861 3.jpg" alt="Outdoor fitness area at Stratford Park used for training" loading="lazy">
+        <img class="img-a" src="./pics/IMG_7855 3.JPG" alt="Press-up on a training mat outdoors" loading="lazy">
+        <img class="img-b" src="./pics/IMG_7863 3.jpg" alt="Outdoor yoga and stretching mats set out in a park" loading="lazy">
       </div>
       <div class="story-content" data-reveal>
         <div class="eyebrow">My Story</div>
@@ -343,27 +348,14 @@
   </div>
   <div class="about-marquee-wrap">
     <div class="about-marquee">
-      <img src="./pics/IMG_7856 3.jpg" alt="Group lunges in the park">
-      <img src="./pics/IMG_7860 3.jpg" alt="TRX suspension training group">
-      <img src="./pics/IMG_7858 3.jpg" alt="Boxing training session">
-      <img src="./pics/IMG_7883 2.jpg" alt="Group sit-up session in the park">
-      <img src="./pics/IMG_7859 3.jpg" alt="Morning stretch and warm-up">
-      <img src="./pics/IMG_7889 2.jpg" alt="Women running in East London park">
-      <img src="./pics/IMG_7933.jpg" alt="Side plank workout">
-      <img src="./pics/IMG_8096.JPG" alt="Dumbbell training outdoors">
-      <img src="./pics/IMG_8723.JPG" alt="Dean coaching boxing pads">
-      <img src="./pics/IMG_7911_SnapseedCopy.jpg" alt="Group crunches in park">
-      <!-- duplicate for seamless loop -->
-      <img src="./pics/IMG_7856 3.jpg" alt="Group lunges in the park" aria-hidden="true">
-      <img src="./pics/IMG_7860 3.jpg" alt="TRX suspension training group" aria-hidden="true">
-      <img src="./pics/IMG_7858 3.jpg" alt="Boxing training session" aria-hidden="true">
-      <img src="./pics/IMG_7883 2.jpg" alt="Group sit-up session in the park" aria-hidden="true">
-      <img src="./pics/IMG_7859 3.jpg" alt="Morning stretch and warm-up" aria-hidden="true">
-      <img src="./pics/IMG_7889 2.jpg" alt="Women running in East London park" aria-hidden="true">
-      <img src="./pics/IMG_7933.jpg" alt="Side plank workout" aria-hidden="true">
-      <img src="./pics/IMG_8096.JPG" alt="Dumbbell training outdoors" aria-hidden="true">
-      <img src="./pics/IMG_8723.JPG" alt="Dean coaching boxing pads" aria-hidden="true">
-      <img src="./pics/IMG_7911_SnapseedCopy.jpg" alt="Group crunches in park" aria-hidden="true">
+      <img alt="Group lunges in the park" src="/pics/optimized/training-7856.webp" srcset="/pics/optimized/carousel/training-7856-320.webp 320w, /pics/optimized/carousel/training-7856-480.webp 480w, /pics/optimized/training-7856.webp 640w" sizes="(max-width:350px) 200px, (max-width:450px) 57vw, (max-width:767px) 256px, 498px" width="640" height="360" loading="eager" fetchpriority="low" decoding="async">
+      <img alt="TRX suspension training group" src="/pics/optimized/training-7860.webp" srcset="/pics/optimized/carousel/training-7860-320.webp 320w, /pics/optimized/carousel/training-7860-480.webp 480w, /pics/optimized/training-7860.webp 640w" sizes="(max-width:350px) 200px, (max-width:450px) 57vw, (max-width:767px) 256px, 498px" width="640" height="360" loading="eager" fetchpriority="low" decoding="async">
+      <img alt="Boxing training session" src="/pics/optimized/training-7858.webp" srcset="/pics/optimized/carousel/training-7858-320.webp 320w, /pics/optimized/carousel/training-7858-480.webp 480w, /pics/optimized/training-7858.webp 640w" sizes="(max-width:350px) 200px, (max-width:450px) 57vw, (max-width:767px) 256px, 498px" width="640" height="360" loading="eager" fetchpriority="low" decoding="async">
+      <img alt="Group sit-up session in the park" src="/pics/optimized/training-7883.webp" srcset="/pics/optimized/carousel/training-7883-320.webp 320w, /pics/optimized/carousel/training-7883-480.webp 480w, /pics/optimized/training-7883.webp 585w" sizes="(max-width:350px) 200px, (max-width:450px) 57vw, (max-width:767px) 256px, 498px" width="585" height="329" loading="eager" fetchpriority="low" decoding="async">
+      <img alt="Morning stretch and warm-up" src="/pics/optimized/training-7859.webp" srcset="/pics/optimized/carousel/training-7859-320.webp 320w, /pics/optimized/carousel/training-7859-480.webp 480w, /pics/optimized/training-7859.webp 640w" sizes="(max-width:350px) 200px, (max-width:450px) 57vw, (max-width:767px) 256px, 498px" width="640" height="360" loading="eager" fetchpriority="low" decoding="async">
+      <img alt="Women running in East London park" src="/pics/optimized/training-7889.webp" srcset="/pics/optimized/carousel/training-7889-320.webp 320w, /pics/optimized/carousel/training-7889-480.webp 480w, /pics/optimized/training-7889.webp 585w" sizes="(max-width:350px) 200px, (max-width:450px) 57vw, (max-width:767px) 256px, 498px" width="585" height="329" loading="eager" fetchpriority="low" decoding="async">
+      <img alt="Side plank workout" src="/pics/optimized/training-7933.webp" srcset="/pics/optimized/carousel/training-7933-320.webp 320w, /pics/optimized/carousel/training-7933-480.webp 480w, /pics/optimized/training-7933.webp 585w" sizes="(max-width:350px) 200px, (max-width:450px) 57vw, (max-width:767px) 256px, 498px" width="585" height="329" loading="eager" fetchpriority="low" decoding="async">
+      <img alt="Group crunches in park" src="/pics/optimized/carousel/training-7911-640.webp" srcset="/pics/optimized/carousel/training-7911-320.webp 320w, /pics/optimized/carousel/training-7911-480.webp 480w, /pics/optimized/carousel/training-7911-640.webp 640w" sizes="(max-width:350px) 200px, (max-width:450px) 57vw, (max-width:767px) 256px, 498px" width="640" height="360" loading="eager" fetchpriority="low" decoding="async">
     </div>
   </div>
 </section>
@@ -493,7 +485,7 @@
   <div class="db-footer-inner">
     <div>
       <div class="db-footer-brand">
-        <img src="./logo-136.png" alt="DB's Workouts logo" width="68" height="68" loading="lazy">
+        <img src="/pics/optimized/logo-3d-matte-160.webp" alt="DB's Workouts logo" width="68" height="68" loading="lazy" srcset="/pics/optimized/logo-3d-matte-160.webp 160w, /pics/optimized/logo-3d-matte-320.webp 320w" sizes="68px">
         <div><div class="db-fb-name">DB's Workouts</div><span class="db-fb-tag">East London Personal Trainer</span><span class="db-fb-stars"><a href="https://maps.google.com/?cid=5699876526247742243" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px" aria-label="Read our Google reviews">★★★★★ Google Rated</a></span></div>
       </div>
       <p style="font-size:.85rem;max-width:280px;line-height:1.7;color:var(--text-muted);margin-top:24px">Premium personal training across East London &amp; Essex parks. REPs certified since 2019.</p>
@@ -529,12 +521,11 @@
   <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.55 4.123 1.511 5.863L.057 23.01a.5.5 0 00.633.633l5.183-1.461A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.654-.49-5.193-1.349l-.371-.219-3.838 1.082 1.093-3.783-.238-.39A9.943 9.943 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
 </a>
 
-<script src="Script/cookie-consent.js" defer></script>
+<script src="Script/cookie-consent.js?v=perf-20261202" defer></script>
 <script>
 var ro=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('revealed');ro.unobserve(x.target);}});},{threshold:.12});
   document.querySelectorAll('[data-reveal]').forEach(function(el){ro.observe(el);});
-  var co=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){var el=x.target,t=parseInt(el.dataset.count),p=t>=100,d=1800,s=performance.now();(function tick(n){var pct=Math.min((n-s)/d,1),ease=1-Math.pow(1-pct,3);el.textContent=Math.round(ease*t)+(p?'+':'');if(pct<1)requestAnimationFrame(tick);})(performance.now());co.unobserve(el);}});},{threshold:.5});
-  document.querySelectorAll('[data-count]').forEach(function(el){co.observe(el);});
+  // Stats display their final values immediately.
 </script>
 <!-- db-mobile-bar -->
 <style>
@@ -550,9 +541,9 @@ var ro=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
 }
 </style>
 <div id="dbMobileBar" role="navigation" aria-label="Contact Dean">
-  <a class="mb-call" href="tel:+447752300937" aria-label="Call Dean">Call</a>
+  <a class="mb-call" href="tel:+447752300937" aria-label="Call Dean">Call Dean</a>
   <a class="mb-wa" href="https://wa.me/447752300937?text=Hi%20Dean%2C%20I%20found%20you%20online%20and%20I%27d%20like%20a%20free%20consultation%20call." target="_blank" rel="noopener" aria-label="WhatsApp Dean">WhatsApp</a>
-  <a class="mb-book" href="/contact">Free Call</a>
+  <a class="mb-book" href="/contact">Book a call</a>
 </div>
 <script>(function(){var b=document.getElementById('dbMobileBar');if(!b)return;var h=document.querySelector('.seo-hero,.about-hero,.db-page-hero,.fp-hero,section.hero,.hero-local');function u(){var end=h?h.getBoundingClientRect().bottom+window.scrollY-60:window.innerHeight*0.9;b.classList.toggle('show',window.scrollY>end);}u();window.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);})();</script>
 </body>

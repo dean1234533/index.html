@@ -2,7 +2,7 @@
 import os, re, glob
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-CONSENT_TAG = '  <script src="/Script/cookie-consent.js"></script>'
+CONSENT_TAG = '  <script src="/Script/cookie-consent.js?v=perf-20261202"></script>'
 
 # Patterns to remove — GTM inline scripts, GA4 inline scripts, Clarity inline scripts
 PATTERNS = [

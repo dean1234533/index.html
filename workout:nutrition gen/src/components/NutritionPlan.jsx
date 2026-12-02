@@ -121,7 +121,7 @@ export default function NutritionPlan({ data }) {
               transition={{ delay: 0.25 + i * 0.06 }}
               className="flex gap-4 px-6 py-4"
             >
-              <div className="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+              <div className="db-icon-box w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
                 <MealIcon className="w-4 h-4 text-primary" />
               </div>
               <div>
@@ -145,7 +145,7 @@ export default function NutritionPlan({ data }) {
         transition={{ delay: 0.35 }}
         className="flex items-center gap-4 p-5 rounded-2xl bg-sky-50 border border-sky-200"
       >
-        <div className="w-12 h-12 rounded-2xl bg-sky-100 flex items-center justify-center shrink-0">
+        <div className="db-icon-box w-12 h-12 rounded-2xl bg-sky-100 flex items-center justify-center shrink-0">
           <Droplets className="w-6 h-6 text-sky-500" />
         </div>
         <div>

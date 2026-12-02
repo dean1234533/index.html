@@ -70,7 +70,7 @@ SERVICES = [
             ("Do I need to get fit before booking a personal trainer?", "No. Dean builds sessions around your starting ability. Beginners and people returning after a break are welcome."),
             ("What should I bring to an outdoor PT session?", "Wear comfortable training clothes and suitable footwear, and bring water. Dean provides the session equipment."),
             ("Can I try a session without buying a block?", "Yes. Pay-as-you-go personal training is £50 per session. You can start there without a contract or minimum commitment."),
-            ("What happens in the free consultation call?", "It is a 20-minute conversation, in person or by phone, about your goals, fitness history and whether Dean's outdoor personal training is a good fit."),
+            ("What happens in the free consultation call?", "It is a conversation, in person or by phone, about your goals, fitness history and whether Dean's outdoor personal training is a good fit."),
         ],
     },
     {

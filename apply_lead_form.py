@@ -23,16 +23,19 @@ SCRIPT = r'''<script>
     var f=document.getElementById('leadForm'),m=document.getElementById('leadMsg');
     if(!f)return;
     var API='__API__',t0=Date.now(),sid=t0.toString(36)+Math.random().toString(36).slice(2,10),kind=f.getAttribute('data-kind')||'pt';
-    f.querySelector('[name=source]').value=location.href;
+    f.querySelector('[name=source]').value=location.origin+location.pathname;
     try{var rf=new URLSearchParams(location.search).get('ref');if(rf)f.querySelector('[name=referrer]').value=rf.slice(0,60);}catch(e){}
     f.querySelector('[name=_subject]').value='New enquiry from '+(document.title.split('|')[0].trim()||'website');
-    function done(){f.style.display='none';m.style.display='block';m.style.color='#25D366';m.textContent=f.getAttribute('data-thanks');}
+    function done(){f.style.display='none';m.style.display='block';m.style.color='#25D366';m.textContent=f.getAttribute('data-thanks');if(window.dbwLeadTracking)window.dbwLeadTracking.saved(f,kind);}
     function fail(msg){var b=f.querySelector('button');b.disabled=false;b.textContent=f.getAttribute('data-btn');m.style.display='block';m.style.color='#ff5a6e';m.textContent=msg||'Something went wrong. Please WhatsApp or call Dean on 07752 300937.';}
     f.addEventListener('submit',function(e){
       e.preventDefault();
       var b=f.querySelector('button');b.disabled=true;b.textContent='Sending...';
       var d=new FormData(f),email=(d.get('email')||'').trim(),goal=d.get('goal')||'';
-      var body={submissionId:sid,startedAt:t0,hp_check:d.get('_gotcha')||'',privacyAccepted:d.get('privacy')==='yes',name:d.get('name')||'',email:email,phone:d.get('phone')||'',area:d.get('area')||'',referredBy:(d.get('referrer')||'').trim().slice(0,60),preferredContact:email?'any':'phone',mode:kind==='online'?'online':(kind==='massage'?'in_person':'either'),goals:(kind==='massage'?'Massage enquiry. Main need: ':'Main goal: ')+goal,message:'From the website page: '+(document.title.split('|')[0].trim()||location.pathname)};
+      var source=window.dbwLeadTracking?window.dbwLeadTracking.sourceNote():'Website page: '+location.pathname;
+      d.set('source',window.dbwLeadTracking?window.dbwLeadTracking.sourceUrl():location.origin+location.pathname);
+      d.set('attribution',source);
+      var body={submissionId:sid,startedAt:t0,hp_check:d.get('_gotcha')||'',privacyAccepted:d.get('privacy')==='yes',name:d.get('name')||'',email:email,phone:d.get('phone')||'',area:d.get('area')||'',referredBy:(d.get('referrer')||'').trim().slice(0,60),preferredContact:email?'any':'phone',mode:kind==='online'?'online':(kind==='massage'?'in_person':'either'),goals:(kind==='massage'?'Massage enquiry. Main need: ':'Main goal: ')+goal,message:'From the website page: '+(document.title.split('|')[0].trim()||location.pathname)+'\n'+source};
       fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
         .then(function(r){
           if(r.ok){done();return;}
@@ -58,21 +61,21 @@ def form_html(kind, thanks, btn):
     opts = ''.join('<option>%s</option>' % g for g in goals)
     return f'''<form id="leadForm" action="{FORMSPREE}" method="POST" {MARK} data-kind="{kind}" data-btn="{btn}" data-thanks="{thanks}">
     <div class="lf-row">
-      <input type="text" name="name" placeholder="Your name *" required autocomplete="name">
-      <input type="tel" name="phone" placeholder="Phone or WhatsApp *" required autocomplete="tel">
+      <input type="text" name="name" placeholder="Your name *" aria-label="Your name" required autocomplete="name">
+      <input type="tel" name="phone" placeholder="Phone or WhatsApp *" aria-label="Phone or WhatsApp" required autocomplete="tel">
     </div>
     <div class="lf-row">
-      <input type="email" name="email" placeholder="Email (optional)" autocomplete="email">
-      <input type="text" name="area" placeholder="Your area, e.g. Stratford" autocomplete="address-level2">
+      <input type="email" name="email" placeholder="Email (optional)" aria-label="Email (optional)" autocomplete="email">
+      <input type="text" name="area" placeholder="Your area, e.g. Stratford" aria-label="Your area" autocomplete="address-level2">
     </div>
-    <input type="text" name="referrer" placeholder="Who referred you? (optional)" autocomplete="off">
-    <select name="goal" required>
+    <input type="text" name="referrer" placeholder="Who referred you? (optional)" aria-label="Who referred you? (optional)" autocomplete="off">
+    <select name="goal" aria-label="Your main goal" required>
       <option value="" disabled selected>{label}</option>
       {opts}
     </select>
     <input type="hidden" name="source" value="">
     <input type="hidden" name="_subject" value="New enquiry from website page">
-    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Leave this field empty" style="display:none">
     <label class="lf-check"><input type="checkbox" name="privacy" value="yes" required><span>I agree to my details being used to reply to my enquiry, as explained in the <a href="/privacy-policy" target="_blank" rel="noopener">privacy policy</a>.</span></label>
     <button type="submit">{btn}</button>
   </form>'''
@@ -94,7 +97,7 @@ def full_block(kind):
 <div class="info-block" id="free-consultation" style="margin-top:28px;">
   <style>
     #free-consultation{{background:#111;border-left:4px solid #b30018;border-radius:0 6px 6px 0;padding:20px;margin:24px auto;max-width:800px;color:#fff;font-family:"IBM Plex Serif",serif}}
-    #free-consultation .redText{{color:#b30018}}
+    #free-consultation .redText{{color:#ff5c6c}}
     #leadForm{{display:grid;gap:10px;margin-top:12px}}
     #leadForm input,#leadForm select{{width:100%;padding:12px 14px;border-radius:6px;border:1px solid rgba(255,255,255,.25);background:#0a0a0a;color:#fff;font:inherit;font-size:16px}}
     #leadForm .lf-row{{display:grid;grid-template-columns:1fr 1fr;gap:10px}}

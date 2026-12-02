@@ -13,7 +13,7 @@
   <meta name="geo.placename" content="East London">
   <meta name="theme-color" content="#080808">
   <link rel="canonical" href="https://dbworkouts.co.uk/contact">
-  <link rel="icon" href="./pics/IMG_8101.JPG" type="image/png" sizes="128x128">
+  <link rel="icon" href="./pics/icon-192.png" type="image/png" sizes="128x128">
   <link rel="apple-touch-icon" sizes="180x180" href="logo.png">
   <link rel="manifest" href="/manifest.json">
 
@@ -35,67 +35,92 @@
 
   <!-- Structured Data -->
   <script type="application/ld+json">
-  [
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": "https://dbworkouts.co.uk/#business",
-      "name": "DB's Workouts",
-      "description": "REPs certified personal trainer offering outdoor 1-to-1 PT sessions across East London and Essex. REPs certified since 2019.",
-      "url": "https://dbworkouts.co.uk",
-      "telephone": "+447752300937",
-      "email": "dbs_workouts@yahoo.com",
-      "priceRange": "££",
-      "image": "https://dbworkouts.co.uk/pics/IMG_8101.JPG",
-      "logo": "https://dbworkouts.co.uk/pics/logo.png",
-      "address": {
-        "@type": "PostalAddress",
-        
-        "addressLocality": "Stratford",
-        "addressRegion": "Greater London",
-        
-        "addressCountry": "GB"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "70",
-        "bestRating": "5"
-      },
-      "openingHoursSpecification": [
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "06:00", "closes": "20:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "14:00" }
-      ],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+447752300937",
-        "contactType": "customer service",
-        "areaServed": "GB",
-        "availableLanguage": "English"
-      },
-      "areaServed": ["East London","Walthamstow","Ilford","Hackney","Chingford","Dagenham","Leyton","Leytonstone","Manor Park","Forest Gate","Plaistow","Barking"],
-      "sameAs": [
-        "https://www.facebook.com/dbs.workouts1",
-        "https://www.instagram.com/dbs_workouts",
-        "https://www.linkedin.com/in/db-s-workouts-2aa057214"
-      ]
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://dbworkouts.co.uk/#business",
+    "name": "DB's Workouts",
+    "description": "REPs certified personal trainer offering outdoor 1-to-1 PT sessions across East London and Essex. REPs certified since 2019.",
+    "url": "https://dbworkouts.co.uk",
+    "telephone": "+447752300937",
+    "email": "dbs_workouts@yahoo.com",
+    "priceRange": "££",
+    "image": "https://dbworkouts.co.uk/pics/IMG_8101.JPG",
+    "logo": "https://dbworkouts.co.uk/logo.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Stratford",
+      "addressRegion": "Greater London",
+      "addressCountry": "GB"
     },
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://dbworkouts.co.uk" },
-        { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://dbworkouts.co.uk/contact" }
-      ]
-    }
-  ]
-  </script>
+    "openingHoursSpecification": [
+  {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "00:00",
+    "closes": "23:59"
+  }
+],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+447752300937",
+      "contactType": "customer service",
+      "areaServed": "GB",
+      "availableLanguage": "English"
+    },
+    "areaServed": [
+      "East London",
+      "Walthamstow",
+      "Ilford",
+      "Hackney",
+      "Chingford",
+      "Dagenham",
+      "Leyton",
+      "Leytonstone",
+      "Manor Park",
+      "Forest Gate",
+      "Plaistow",
+      "Barking"
+    ],
+    "sameAs": [
+      "https://www.facebook.com/dbs.workouts1",
+      "https://www.instagram.com/dbs_workouts",
+      "https://www.linkedin.com/in/db-s-workouts-2aa057214"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://dbworkouts.co.uk"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://dbworkouts.co.uk/contact"
+      }
+    ]
+  }
+]
+</script>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
-
   <!-- Global design system -->
   <link rel="stylesheet" href="Styles/db.css?v=10">
 
@@ -213,6 +238,7 @@
       margin: 0 0 28px;
     }
     .db-form {
+      scroll-margin-top: 110px;
       display: flex;
       flex-direction: column;
       gap: 16px;
@@ -449,7 +475,7 @@
       "name": "When is Dean available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Monday to Friday 06:30 to 20:00 and Saturday 07:00 to 18:00."
+        "text": "Open 24 hours, Monday to Sunday. Training sessions are by appointment."
       }
     },
     {
@@ -487,18 +513,23 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/Styles/site-navigation.css?v=1">
-<script defer src="/Script/site-navigation.js?v=1"></script>
+<link rel="stylesheet" href="/Styles/site-navigation.css?v=13">
+<script type="module" src="/Script/site-navigation.js?v=7"></script>
+<link id="sport-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link id="sport-design" rel="stylesheet" href="/Styles/sport-system.css?v=31">
+<link rel="preconnect" href="https://www.google.com">
+<link rel="preconnect" href="https://maps.gstatic.com">
 </head>
 
-<body>
+<body class="sport-site sport-contact">
 
 <!-- NAV -->
+<svg class="wordmark-inset-defs" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false"><defs><filter id="db-wordmark-cut" x="-10%" y="-25%" width="120%" height="160%" color-interpolation-filters="sRGB"><feOffset in="SourceAlpha" dx="0.6" dy="1.6" result="cut-offset"/><feGaussianBlur in="cut-offset" stdDeviation="0.35" result="cut-blur"/><feComposite in="SourceAlpha" in2="cut-blur" operator="out" result="cut-edge"/><feFlood flood-color="#000000" flood-opacity="0.95"/><feComposite in2="cut-edge" operator="in" result="cut-shadow"/><feComposite in="cut-shadow" in2="SourceGraphic" operator="over" result="cut-face"/><feOffset in="SourceAlpha" dx="-0.4" dy="-0.9" result="bevel-offset"/><feComposite in="SourceAlpha" in2="bevel-offset" operator="out" result="bevel-edge"/><feFlood flood-color="#ffffff" flood-opacity="0.8"/><feComposite in2="bevel-edge" operator="in" result="bevel-light"/><feComposite in="bevel-light" in2="cut-face" operator="over"/></filter></defs></svg>
 <header class="primary-nav" id="primaryNav">
 <div class="primary-nav-inner">
-<a class="primary-brand" href="/" aria-label="DB's Workouts home"><img src="/pics/optimized/logo-160.webp" alt="" width="56" height="56" decoding="async"><span>DB's Workouts</span></a>
+<a class="primary-brand" href="/" aria-label="DB's Workouts home"><img src="/pics/optimized/logo-3d-matte-160.webp" alt="DB&#x27;s Workouts logo" decoding="async" width="72" height="72" srcset="/pics/optimized/logo-3d-matte-160.webp 160w, /pics/optimized/logo-3d-matte-320.webp 320w" sizes="72px"><span>DB's Workouts</span></a>
 <button class="primary-toggle" id="navigationToggle" type="button" aria-label="Open navigation" aria-controls="navigationPanel" aria-expanded="false"><span></span><span></span><span></span></button>
-<nav class="primary-links" id="navigationPanel" aria-label="Main navigation"><details class="primary-dropdown"><summary>Training<span aria-hidden="true">⌄</span></summary><div class="primary-dropdown-links"><a href="/">One-to-one training</a><a href="/boxing-fitness-east-london">Boxing fitness</a><a href="/female-personal-trainer-east-london">Female personal trainer</a><a href="/weight-loss-personal-trainer-east-london">Weight loss coaching</a><a href="/personal-training-for-beginners-east-london">Training for beginners</a><a href="/mobile-personal-trainer-east-london">Mobile personal training</a><a href="/pair-personal-training-east-london">Pair sessions</a><a href="/mobile-sports-massage-east-london">Mobile sports massage</a><a href="/online-personal-training">Online personal training</a></div></details><a href="/personal-trainer-east-london-areas">Areas</a><a href="/pricing">Pricing</a><a href="/testimonials">Results</a><a href="/about">About Dean</a><details class="primary-dropdown"><summary>More<span aria-hidden="true">⌄</span></summary><div class="primary-dropdown-links"><a href="/blog">Blog</a><a href="/tools">Free fitness tools</a><a href="https://app.dbworkouts.co.uk/">AI plans</a><a href="/contact" aria-current="page">Contact Dean</a></div></details><a class="primary-book" href="/contact">Book free consultation call <span aria-hidden="true">↗</span></a></nav>
+<nav class="primary-links" id="navigationPanel" aria-label="Main navigation"><details class="primary-dropdown"><summary>Training<span aria-hidden="true">⌄</span></summary><div class="primary-dropdown-links"><a href="/">One-to-one training</a><a href="/boxing-fitness-east-london">Boxing fitness</a><a href="/female-personal-trainer-east-london">Female personal trainer</a><a href="/weight-loss-personal-trainer-east-london">Weight loss coaching</a><a href="/personal-training-for-beginners-east-london">Training for beginners</a><a href="/mobile-personal-trainer-east-london">Mobile personal training</a><a href="/pair-personal-training-east-london">Pair sessions</a><a href="/mobile-sports-massage-east-london">Mobile sports massage</a><a href="/online-personal-training">Online personal training</a></div></details><a href="/personal-trainer-east-london-areas">Areas</a><a href="/pricing">Pricing</a><a href="/testimonials">Results</a><a href="/about">About Dean</a><details class="primary-dropdown"><summary>More<span aria-hidden="true">⌄</span></summary><div class="primary-dropdown-links"><a href="/blog">Blog</a><a href="/tools">Free fitness tools</a><a href="https://app.dbworkouts.co.uk/">AI plans</a><a href="/contact" aria-current="page">Contact Dean</a></div></details><a class="primary-book" href="/contact">Book free consultation call</a></nav>
 </div></header>
 
 
@@ -506,7 +537,7 @@
 <section class="db-page-hero">
   <div class="db-container">
     <p class="db-eyebrow" data-reveal>Get In Touch</p>
-    <h1 data-reveal>Let's Start Your<br><span class="db-accent-text">Transformation</span></h1>
+    <h1 data-reveal>Book Your Free<br><span class="db-accent-text">Consultation Call</span></h1>
     <p class="db-page-hero-sub" data-reveal>Book your free consultation call today. No hard sell, no commitment — just an honest conversation about your goals.</p>
   </div>
 </section>
@@ -567,16 +598,16 @@
 
       <!-- LEFT: Contact form -->
       <div class="contact-form-card">
-        <h2>Send a Message</h2>
+        <h2>Request Your Free Consultation Call</h2>
         <p class="form-sub">Fill in your details and Dean will get back to you within 2 hours.</p>
 
         <form class="db-form" id="contactForm" action="https://formspree.io/f/mjgzzowv" method="POST" novalidate>
           <div class="db-form-row">
-            <input type="text" name="name" placeholder="Your Name *" required autocomplete="name">
-            <input type="email" name="email" placeholder="Email Address (optional)" autocomplete="email">
+            <input type="text" name="name" placeholder="Your Name *" required autocomplete="name" aria-label="Your Name">
+            <input type="email" name="email" placeholder="Email Address (optional)" autocomplete="email" aria-label="Email Address (optional)">
           </div>
-          <input type="tel" name="phone" placeholder="Phone or WhatsApp *" required autocomplete="tel">
-          <select name="goal" required>
+          <input type="tel" name="phone" placeholder="Phone or WhatsApp *" required autocomplete="tel" aria-label="Phone or WhatsApp">
+          <select name="goal" aria-label="Your main goal" required>
             <option value="" disabled selected>What's your main goal?</option>
             <option value="Weight Loss">Weight Loss</option>
             <option value="Build Muscle">Build Muscle</option>
@@ -585,13 +616,13 @@
             <option value="General Health">General Health</option>
             <option value="Other">Other</option>
           </select>
-          <input type="text" name="referrer" placeholder="Who referred you? (optional)" autocomplete="off">
-          <textarea name="message" placeholder="Tell Dean a bit about yourself and your goals…" rows="5"></textarea>
+          <input type="text" name="referrer" placeholder="Who referred you? (optional)" autocomplete="off" aria-label="Who referred you? (optional)">
+          <textarea name="message" placeholder="Tell Dean a bit about yourself and your goals…" rows="5" aria-label="Tell Dean a bit about yourself and your goals…"></textarea>
           <label style="display:flex;gap:10px;align-items:flex-start;font-size:.9rem;line-height:1.4;margin:4px 0 2px">
             <input type="checkbox" name="privacy" value="yes" required style="margin-top:3px;flex:none;width:18px;height:18px;padding:0;-webkit-appearance:checkbox;appearance:auto;accent-color:#b30018">
             <span>I agree to my details being used to reply to my enquiry and arrange training, as explained in the <a href="/privacy-policy" target="_blank" rel="noopener">privacy policy</a>.</span>
           </label>
-          <button type="submit" class="db-btn db-btn-primary" style="width:100%;">Send Message</button>
+          <button type="submit" class="db-btn db-btn-primary" style="width:100%;">Request My Free Consultation Call</button>
         </form>
 
         <div class="form-success" id="formSuccess">
@@ -612,7 +643,7 @@
         <div class="info-card">
           <h3>What to Expect</h3>
           <ul class="expect-list">
-            <li>Free 30-minute consultation call — no catch</li>
+            <li>Free consultation call — no catch</li>
             <li>No pressure and no hard sell, ever</li>
             <li>Dean will assess your goals and history</li>
             <li>A personalised plan outline, on the spot</li>
@@ -624,12 +655,8 @@
         <div class="info-card">
           <h3>Operating Hours</h3>
           <div class="hours-grid">
-            <span class="hours-day">Monday – Friday</span>
-            <span class="hours-time">6:00 am – 8:00 pm</span>
-            <span class="hours-day">Saturday</span>
-            <span class="hours-time">7:00 am – 2:00 pm</span>
-            <span class="hours-day">Sunday</span>
-            <span class="hours-time">Closed</span>
+            <span class="hours-day">Monday – Sunday</span>
+            <span class="hours-time">Open 24 hours</span>
           </div>
           <div class="response-badge" style="margin-top:16px;">
             <span class="response-dot"></span>
@@ -732,14 +759,14 @@
     </div>
     <div style="border-radius:14px;overflow:hidden;border:1px solid var(--border);">
       <iframe
-        src="https://maps.google.com/maps?q=Barley+Lane+Park,+Goodmayes,+Ilford+RM6+4RE&z=12&output=embed"
-        loading="lazy"
+        src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1sBarley+Lane+Park,+Goodmayes,+Ilford+RM6+4RE!6i12"
+        loading="eager"
         style="width:100%;height:320px;border:0;display:block;filter:grayscale(15%) invert(90%) hue-rotate(180deg)"
         allowfullscreen=""
         title="DB's Workouts training area — East London parks"></iframe>
     </div>
     <p style="text-align:center;margin-top:14px;">
-      <a href="https://www.google.com/search?q=DB%27s+Workouts+Personal+Trainer+East+London" target="_blank" rel="noopener" style="font-size:.85rem;color:var(--accent);text-decoration:underline;">View DB's Workouts on Google →</a>
+      <a href="https://www.google.com/search?q=DB%27s+Workouts+Personal+Trainer+East+London" target="_blank" rel="noopener" style="font-size:.85rem;color:var(--accent);text-decoration:underline;">View DB's Workouts on Google</a>
     </p>
   </section>
 
@@ -765,7 +792,7 @@
           Do you offer a trial session?
         </button>
         <div class="db-faq-a">
-          <p>Yes — every new client gets a free 30-minute consultation call. It's a real conversation about your goals, training history, and what you want to achieve. No sales pitch, no pressure. It is a conversation, not a training session.</p>
+          <p>Yes — every new client gets a free consultation call. It's a real conversation about your goals, training history, and what you want to achieve. No sales pitch, no pressure. It is a conversation, not a training session.</p>
         </div>
       </div>
 
@@ -810,7 +837,7 @@
 <h3 style="font-size:1.05rem;margin:22px 0 6px;color:#fff;">Is the first consultation free?</h3>
 <p style="line-height:1.7;color:rgba(255,255,255,.75);margin:0;">Yes. The initial consultation is free with no commitment.</p>
 <h3 style="font-size:1.05rem;margin:22px 0 6px;color:#fff;">When is Dean available?</h3>
-<p style="line-height:1.7;color:rgba(255,255,255,.75);margin:0;">Monday to Friday 06:30 to 20:00 and Saturday 07:00 to 18:00.</p>
+<p style="line-height:1.7;color:rgba(255,255,255,.75);margin:0;">Open 24 hours, Monday to Sunday. Training sessions are by appointment.</p>
 <h3 style="font-size:1.05rem;margin:22px 0 6px;color:#fff;">What areas does DB's Workouts cover?</h3>
 <p style="line-height:1.7;color:rgba(255,255,255,.75);margin:0;">East London and Essex, including Stratford, Ilford, Walthamstow, Wanstead, Goodmayes, Romford, East Ham, Forest Gate, Leytonstone and Barking, with dedicated pages for many more areas.</p>
 <h3 style="font-size:1.05rem;margin:22px 0 6px;color:#fff;">How much does a session cost?</h3>
@@ -825,7 +852,7 @@
   <div class="db-footer-inner">
     <div>
       <div class="db-footer-brand">
-        <img src="./logo-136.png" alt="DB's Workouts logo" width="68" height="68" loading="lazy">
+        <img src="/pics/optimized/logo-3d-matte-160.webp" alt="DB's Workouts logo" width="68" height="68" loading="lazy" srcset="/pics/optimized/logo-3d-matte-160.webp 160w, /pics/optimized/logo-3d-matte-320.webp 320w" sizes="68px">
         <div><div class="db-fb-name">DB's Workouts</div><span class="db-fb-tag">East London Personal Trainer</span><span class="db-fb-stars"><a href="https://maps.google.com/?cid=5699876526247742243" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px" aria-label="Read our Google reviews">★★★★★ Google Rated</a></span></div>
       </div>
       <p style="font-size:.85rem;max-width:280px;line-height:1.7;color:var(--text-muted);margin-top:24px">Premium personal training across East London &amp; Essex parks. REPs certified since 2019.</p>
@@ -863,7 +890,7 @@
 </a>
 
 <!-- Cookie consent -->
-<script src="Script/cookie-consent.js" defer></script>
+<script src="Script/cookie-consent.js?v=perf-20261202" defer></script>
 
 <!-- Nav JS -->
 <script>
@@ -903,7 +930,10 @@ var ro=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
       errBox.style.display = 'none';
       if (!form.querySelector('input[name=privacy]').checked) { fail('Please tick the box to agree to the privacy policy.'); return; }
       if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+      if (!form.reportValidity()) { if (btn) { btn.disabled = false; btn.textContent = btnLabel; } return; }
       var data = new FormData(form);
+      var source = window.dbwLeadTracking ? window.dbwLeadTracking.sourceNote() : 'Website page: ' + location.pathname;
+      data.set('source', source);
       var req;
       if (useApp) {
         // Saved straight into Dean's dashboard. The thank-you only shows once the server confirms it was saved.
@@ -914,7 +944,7 @@ var ro=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
           body: JSON.stringify({
             submissionId: submissionId, startedAt: startedAt, hp_check: data.get('hp_check') || '', privacyAccepted: data.get('privacy') === 'yes',
             name: data.get('name') || '', email: data.get('email') || '', phone: data.get('phone') || '', referredBy: (data.get('referrer') || '').trim().slice(0, 60),
-            goals: goal ? 'Main goal: ' + goal : '', message: data.get('message') || ''
+            goals: goal ? 'Main goal: ' + goal : '', message: (data.get('message') || '') + '\n' + source
           })
         }).then(function(r) { return r.json().catch(function() { return {}; }).then(function(j) { if (!r.ok) throw new Error(j.error || 'Something went wrong.'); }); });
       } else {
@@ -923,6 +953,7 @@ var ro=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
       }
       req.then(function() {
         form.style.display = 'none'; success.style.display = 'block';
+        if (window.dbwLeadTracking) window.dbwLeadTracking.saved(form, 'pt');
       }).catch(function(err) {
         fail(err instanceof TypeError ? "We couldn't reach the server." : (err.message || 'Something went wrong.'));
       });
@@ -951,9 +982,9 @@ var ro=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isInterse
 }
 </style>
 <div id="dbMobileBar" role="navigation" aria-label="Contact Dean">
-  <a class="mb-call" href="tel:+447752300937" aria-label="Call Dean">Call</a>
+  <a class="mb-call" href="tel:+447752300937" aria-label="Call Dean">Call Dean</a>
   <a class="mb-wa" href="https://wa.me/447752300937?text=Hi%20Dean%2C%20I%20found%20you%20online%20and%20I%27d%20like%20a%20free%20consultation%20call%20in%20East%20London." target="_blank" rel="noopener" aria-label="WhatsApp Dean">WhatsApp</a>
-  <a class="mb-book" href="/contact">Free Call</a>
+  <a class="mb-book" href="/contact">Book a call</a>
 </div>
 <script>(function(){var b=document.getElementById('dbMobileBar');if(!b)return;var h=document.querySelector('.seo-hero,.about-hero,.db-page-hero,.fp-hero,section.hero,.hero-local');function u(){var end=h?h.getBoundingClientRect().bottom+window.scrollY-60:window.innerHeight*0.9;b.classList.toggle('show',window.scrollY>end);}u();window.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);})();</script>
 </body>

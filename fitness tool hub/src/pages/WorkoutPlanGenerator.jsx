@@ -1,7 +1,7 @@
 // @ts-nocheck
+import ToolHero from "@/components/ToolHero";
 import React, { useState, useRef } from "react";
 import { useLocalStorage } from "@/hooks/useLocalStorage";
-import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { track } from "@/lib/analytics";
 import {
@@ -79,6 +79,7 @@ function ChoiceBtn({ selected, onClick, children }) {
   return (
     <button
       type="button"
+      aria-pressed={selected}
       onClick={onClick}
       className={`rounded-xl border px-3 py-3 text-sm font-bold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B30018] ${
         selected
@@ -91,14 +92,15 @@ function ChoiceBtn({ selected, onClick, children }) {
   );
 }
 
-function NumInput({ value, onChange, placeholder, error }) {
+function NumInput({ label, value, onChange, placeholder, error }) {
   return (
     <input
       type="number"
+      aria-label={label}
       value={value}
       onChange={e => onChange(e.target.value)}
       placeholder={placeholder}
-      className={`h-11 w-full rounded-lg border px-3 text-sm font-semibold text-white bg-zinc-900 outline-none transition-colors focus:ring-2 focus:ring-[#B30018]/30 ${
+      className={`h-11 w-full rounded-lg border px-3 text-sm font-semibold text-white bg-zinc-900 transition-colors focus:ring-2 focus:ring-[#B30018]/30 ${
         error ? "border-[#D0182E]" : "border-zinc-800 focus:border-[#B30018]"
       }`}
     />
@@ -135,7 +137,7 @@ function InputForm({ onGenerate }) {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-7">
+    <form onSubmit={handleSubmit} className="tool-form-panel space-y-7">
       {/* Goal */}
       <Field label="Your Goal" error={errors.goal}>
         <div className="grid grid-cols-2 gap-2">
@@ -160,21 +162,21 @@ function InputForm({ onGenerate }) {
       </Field>
 
       {/* Age / Weight / Height */}
-      <div className="grid grid-cols-3 gap-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
         <Field label="Age" error={errors.age}>
-          <NumInput value={form.age} onChange={v => set("age", v)} placeholder="25" error={errors.age} />
+          <NumInput label="Age" value={form.age} onChange={v => set("age", v)} placeholder="25" error={errors.age} />
         </Field>
         <Field label="Weight (kg)" error={errors.weight}>
-          <NumInput value={form.weight} onChange={v => set("weight", v)} placeholder="75" error={errors.weight} />
+          <NumInput label="Weight (kg)" value={form.weight} onChange={v => set("weight", v)} placeholder="75" error={errors.weight} />
         </Field>
         <Field label="Height (cm)" error={errors.height}>
-          <NumInput value={form.height} onChange={v => set("height", v)} placeholder="175" error={errors.height} />
+          <NumInput label="Height (cm)" value={form.height} onChange={v => set("height", v)} placeholder="175" error={errors.height} />
         </Field>
       </div>
 
       {/* Fitness Level */}
       <Field label="Fitness Level" error={errors.level}>
-        <div className="grid grid-cols-3 gap-2">
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
           {LEVELS.map(l => (
             <ChoiceBtn key={l.value} selected={form.level === l.value} onClick={() => set("level", l.value)}>
               <span className="block font-bold text-xs">{l.label}</span>
@@ -206,7 +208,7 @@ function InputForm({ onGenerate }) {
           onChange={e => set("injuries", e.target.value)}
           placeholder="e.g. bad knees, shoulder impingement, lower back pain…"
           rows={3}
-          className="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-4 py-3 text-sm text-white placeholder:text-zinc-600 focus:outline-none focus:border-[#B30018] focus:ring-2 focus:ring-[#B30018]/30 transition-colors resize-none"
+          className="w-full rounded-xl border border-zinc-800 bg-zinc-900 px-4 py-3 text-sm text-white placeholder:text-zinc-600 focus:border-[#B30018] focus:ring-2 focus:ring-[#B30018]/30 transition-colors resize-none"
         />
       </div>
 
@@ -223,13 +225,6 @@ function InputForm({ onGenerate }) {
 
 // ─── WORKOUT PLAN ──────────────────────────────────────────────────────────────
 
-const typeColors = {
-  compound:  "bg-blue-900/40 text-blue-400",
-  isolation: "bg-violet-900/40 text-violet-400",
-  cardio:    "bg-orange-900/40 text-orange-400",
-  power:     "bg-red-900/40 text-red-400",
-  stability: "bg-teal-900/40 text-teal-400",
-};
 
 function WorkoutPlan({ data }) {
   const { days, restDays, injuryNote } = data;
@@ -269,7 +264,7 @@ function WorkoutPlan({ data }) {
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2 flex-wrap">
                     <span className="font-semibold text-sm text-white">{ex.name}</span>
-                    <span className={`text-[10px] px-2 py-0.5 rounded-full font-medium ${typeColors[ex.type] || "bg-zinc-800 text-zinc-400"}`}>
+                    <span className="text-xs font-medium text-zinc-400">
                       {ex.type}
                     </span>
                   </div>
@@ -391,7 +386,7 @@ function NutritionPlan({ data }) {
               transition={{ delay: 0.2 + i * 0.05 }}
               className="flex gap-4 px-6 py-4"
             >
-              <div className="w-8 h-8 rounded-lg bg-[#B30018]/20 flex items-center justify-center shrink-0 mt-0.5">
+              <div className="db-icon-box w-8 h-8 rounded-lg bg-[#B30018]/20 flex items-center justify-center shrink-0 mt-0.5">
                 <Icon className="w-4 h-4 text-[#B30018]" />
               </div>
               <div>
@@ -410,7 +405,7 @@ function NutritionPlan({ data }) {
 
       {/* Hydration */}
       <div className="flex items-center gap-4 p-5 rounded-2xl bg-sky-900/20 border border-sky-800/40">
-        <div className="w-11 h-11 rounded-xl bg-sky-900/40 flex items-center justify-center shrink-0">
+        <div className="db-icon-box w-11 h-11 rounded-xl bg-sky-900/40 flex items-center justify-center shrink-0">
           <Droplets className="w-5 h-5 text-sky-400" />
         </div>
         <div>
@@ -462,85 +457,20 @@ export default function WorkoutPlanGenerator() {
     <div className="min-h-screen bg-zinc-950 text-zinc-100">
 
       {/* ── Hero ── */}
-      <div className="relative overflow-hidden border-b border-zinc-800/60">
-        {/* Red glow accent */}
-        <div className="pointer-events-none absolute -top-32 left-1/2 -translate-x-1/2 w-[600px] h-[400px] rounded-full bg-[#B30018]/15 blur-[120px]" />
-
-        {/* Back link — left aligned */}
-        <div className="relative mx-auto max-w-2xl px-4 pt-10">
-          <Link
-            to="/tools"
-            className="inline-flex items-center gap-2 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B30018]"
-          >
-            <img src={import.meta.env.BASE_URL + "logo.png"} alt="DB's Workouts" className="h-14 w-14 object-contain" />
-            <div className="text-left">
-              <p className="text-sm font-black leading-none text-white">DB's Workouts</p>
-              <p className="mt-0.5 text-[11px] font-medium leading-none text-zinc-500">← Back to Fitness Tools</p>
-            </div>
-          </Link>
-        </div>
-
-        <div className="relative mx-auto max-w-2xl px-4 pb-14 text-center mt-10">
-
-          {/* Badge */}
-          <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="inline-flex items-center gap-2 rounded-full border border-[#B30018]/30 bg-[#B30018]/10 px-4 py-1.5 text-xs font-bold text-[#F0F8FF] mb-6"
-          >
-            <Dumbbell className="h-3.5 w-3.5 text-[#B30018]" />
-            Free Plan Generator — No Login Required
-          </motion.div>
-
-          {/* Heading */}
-          <motion.h1
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.08 }}
-            className="text-4xl sm:text-6xl font-black leading-tight tracking-tight text-white"
-          >
-            Your Free Workout &amp;<br />
-            <span className="text-[#B30018]">Nutrition Plan</span>
-          </motion.h1>
-
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.18 }}
-            className="mt-5 text-base leading-7 text-zinc-400 max-w-md mx-auto"
-          >
-            Fill in your details and get a personalised weekly training schedule and daily nutrition blueprint — instantly, for free.
-          </motion.p>
-
-          {/* Trust badges */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.28 }}
-            className="mt-6 flex flex-wrap justify-center gap-2"
-          >
-            {["No login", "Instant results", "Created by a REPs PT"].map(b => (
-              <span key={b} className="inline-flex items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900/80 px-3 py-1 text-xs font-semibold text-zinc-400">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#B30018]" />
-                {b}
-              </span>
-            ))}
-          </motion.div>
-        </div>
-      </div>
+      <ToolHero title="Your Free Workout & Nutrition Plan" description="Fill in your details and get a personalised weekly training schedule and daily nutrition blueprint — instantly, for free." tool="workout-plan-generator" />
 
       {/* ── Content ── */}
-      <main className="mx-auto max-w-2xl px-4 py-10 space-y-6">
+      <main className="tool-main tool-plan-main mx-auto max-w-2xl px-4 py-10 space-y-6">
 
         {/* Form / summary */}
         <AnimatePresence mode="wait">
           {!plan ? (
             <motion.div
               key="form"
-              initial={{ opacity: 0, y: 16 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -16 }}
-              className="rounded-3xl border border-zinc-800 bg-zinc-900/60 p-6 sm:p-8 shadow-2xl shadow-black/40"
+              className="tool-plan-form-wrapper"
             >
               <InputForm onGenerate={handleGenerate} />
             </motion.div>
@@ -588,7 +518,7 @@ export default function WorkoutPlanGenerator() {
                   <button
                     key={tab.key}
                     onClick={() => setActiveTab(tab.key)}
-                    className={`flex-1 py-3 px-4 rounded-xl text-sm font-bold transition-all duration-200 ${
+                    className={`flex-1 py-3 px-4 rounded-xl text-sm font-bold transition-colors duration-200 ${
                       activeTab === tab.key
                         ? "bg-[#B30018] text-white shadow-lg shadow-[#B30018]/20"
                         : "text-zinc-500 hover:text-zinc-300"
