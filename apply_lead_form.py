@@ -76,7 +76,7 @@ def form_html(kind, thanks, btn):
     <input type="hidden" name="source" value="">
     <input type="hidden" name="_subject" value="New enquiry from website page">
     <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Leave this field empty" style="display:none">
-    <label class="lf-check"><input type="checkbox" name="privacy" value="yes" required><span>I agree to my details being used to reply to my enquiry, as explained in the <a href="/privacy-policy" target="_blank" rel="noopener">privacy policy</a>.</span></label>
+    <label class="lf-check"><input type="checkbox" name="privacy" value="yes" aria-label="I agree to my details being used to reply to my enquiry" required><span>I agree to my details being used to reply to my enquiry, as explained in the <a href="/privacy-policy" target="_blank" rel="noopener">privacy policy</a>.</span></label>
     <button type="submit">{btn}</button>
   </form>'''
 
