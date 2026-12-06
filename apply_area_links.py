@@ -15,7 +15,7 @@ EXTRA = {'upminster': (51.5586, 0.2510), 'woodford': (51.6078, 0.0339), 'canary-
          'clapton': (51.5614, -0.0553), 'hornchurch': (51.5546, 0.2186), 'loughton': (51.6412, 0.0757), 'rainham': (51.5207, 0.1903)}
 
 # Real service areas listed on the site (Essex towns): never noindexed, whatever the distance
-KEEP = {'upminster', 'hornchurch', 'rainham', 'loughton', 'buckhurst-hill', 'woodford'}
+KEEP = {'woolwich', 'plumstead', 'woolwich-arsenal', 'abbey-wood', 'thamesmead', 'eltham', 'shooters-hill', 'kidbrooke', 'welling', 'upminster', 'hornchurch', 'rainham', 'loughton', 'buckhurst-hill', 'woodford'}
 
 def hav(a, b, c, d):
     R = 3958.8; p = math.pi / 180
