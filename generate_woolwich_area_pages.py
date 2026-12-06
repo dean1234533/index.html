@@ -188,7 +188,7 @@ def main():
         f = f'personal-trainer-{a[0]}.html'; write(f, set_nearby(read(f), a[0]))
     update_sitemap(REINDEX + NEW)
     update_hub([(a[0], a[1]) for a in AREAS])
-    update_llms([(a[0], a[1]) for a in AREAS])
+    update_llms([('woolwich', 'Woolwich'), ('plumstead', 'Plumstead')] + [(a[0], a[1]) for a in AREAS])
     # keep apply_area_links.py from putting noindex back
     p = 'apply_area_links.py'; s = read(p)
     if "'woolwich-arsenal'" not in s:
