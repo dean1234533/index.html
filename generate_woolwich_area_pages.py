@@ -82,8 +82,8 @@ def build(template, slug, name, pc, borough, geo, parks, transport):
     # 1. location-specific phrases first, as tokens, so the generic rename below leaves them alone
     s = s.replace('Woolwich Common, Royal Arsenal Gardens and Thames Path', '@@PLIST@@')
     p2c = ', '.join(parks[:2])
-    s = s.replace('Woolwich Common and Royal Arsenal Gardens and local parks', f'{p2c} and local parks')
     s = s.replace('Woolwich Common and local parks', f'{p2c} and local parks')
+    s = s.replace('Woolwich Common and Royal Arsenal Gardens and local parks', f'{p2c} and local parks')
     s = s.replace('Woolwich Common and Royal Arsenal Gardens', '@@P2@@')
     s = s.replace('Woolwich Common personal trainer', f'{parks[0]} personal trainer')
     s = s.replace('Sessions near Woolwich Common, Royal Arsenal Gardens and Thames Path.', f'Sessions near {plist}.')
@@ -106,6 +106,7 @@ def build(template, slug, name, pc, borough, geo, parks, transport):
     s = s.replace('North Woolwich', '@@NW@@')
     s = s.replace('personal-trainer-woolwich', f'personal-trainer-{slug}')
     s = s.replace('Woolwich, East London', f'{name}, East London' if borough.startswith('Greenwich') else f'{name}, South East London')
+    s = s.replace('WOOLWICH', name.upper())
     s = s.replace('Woolwich', name).replace('SE18', pc)
     s = s.replace('51.4905;0.064', f'{geo[0]};{geo[1]}').replace('51.4905, 0.064', f'{geo[0]}, {geo[1]}')
     s = s.replace('"latitude": 51.4905', f'"latitude": {geo[0]}').replace('"longitude": 0.064', f'"longitude": {geo[1]}')
