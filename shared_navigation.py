@@ -15,8 +15,9 @@ TRAINING = [
     ('/pair-personal-training-east-london', 'Pair sessions'),
     ('/mobile-sports-massage-east-london', 'Mobile sports massage'),
     ('/online-personal-training', 'Online personal training'),
+    ('/pricing#plan-only', 'Online plan only'),
 ]
-MORE = [('/blog', 'Blog'), ('/tools', 'Free fitness tools'), ('https://app.dbworkouts.co.uk/', 'AI plans'), ('/contact', 'Contact Dean')]
+MORE = [('/blog', 'Blog'), ('/tools', 'Free fitness tools'), ('/contact', 'Contact Dean')]
 
 
 def navigation(path='/'):

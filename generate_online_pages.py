@@ -46,7 +46,7 @@ PAGES = [
         "kicker": "ONLINE PERSONAL TRAINER · UK",
         "h1": "Online Personal Trainer in the UK",
         "lead": "Work one-to-one with a qualified personal trainer from wherever you live. 45-minute online sessions, a personalised workout and nutrition plan in the app, and regular check-ins.",
-        "quick": "Dean Burt is a REPs Level 3 personal trainer offering online 1-to-1 personal training anywhere in the UK. Sessions are 45 minutes and cost £30, with a workout and nutrition plan in the DB's Workouts app and regular check-ins included.",
+        "quick": "Dean Burt is a REPs Level 3 personal trainer offering online 1-to-1 personal training anywhere in the UK. Sessions are 45 minutes and cost £30 (minimum 4 sessions a month), with a workout and nutrition plan in the DB's Workouts app and regular check-ins included.",
         "photo": ("50% 18%", "ONLINE PERSONAL TRAINER", "A qualified coach, wherever you live."),
         "area": {"@type": "Country", "name": "United Kingdom"},
         "sections": [
@@ -63,7 +63,7 @@ PAGES = [
         ],
         "faqs": [
             ("Do you offer online personal training across the UK?", "Yes. Online 1-to-1 personal training with DB's Workouts is available wherever you are, as long as you have an internet connection and space to train."),
-            ("How much is an online personal trainer?", "Online 1-to-1 sessions with DB's Workouts cost £30 per 45-minute session, including your workout and nutrition plan in the app and regular check-ins."),
+            ("How much is an online personal trainer?", "Online 1-to-1 sessions with DB's Workouts cost £30 per 45-minute session (minimum 4 sessions a month), including your workout and nutrition plan in the app and regular check-ins."),
             ("Is Dean Burt a qualified personal trainer?", "Yes. Dean is a REPs Level 3 certified personal trainer, qualified since 2019, with a 5.0 rating from 70 Google reviews."),
             ("Is online training a class or one-to-one?", "It is one-to-one. Every session is just you and Dean, so the training is built around your goals and fitness level."),
             ("What do I need to start online personal training?", "A device with an internet connection for your session, somewhere to train and any equipment you have. You do not need a gym membership, and Dean plans around what you can access."),
@@ -78,7 +78,7 @@ PAGES = [
         "kicker": "ONLINE PERSONAL TRAINER · LONDON",
         "h1": "Online Personal Trainer in London",
         "lead": "Train one-to-one with a London personal trainer without the commute. 45-minute online sessions that fit around work and family, with a workout and nutrition plan in the app.",
-        "quick": "DB's Workouts offers online 1-to-1 personal training for people in London. Dean Burt, a REPs Level 3 personal trainer based in East London, runs 45-minute sessions for £30, with a workout and nutrition plan in the DB's Workouts app and regular check-ins.",
+        "quick": "DB's Workouts offers online 1-to-1 personal training for people in London. Dean Burt, a REPs Level 3 personal trainer based in East London, runs 45-minute sessions for £30 (minimum 4 sessions a month), with a workout and nutrition plan in the DB's Workouts app and regular check-ins.",
         "photo": ("50% 14%", "ONLINE · LONDON", "No commute. Just coaching."),
         "area": {"@type": "Place", "name": "London"},
         "sections": [
@@ -93,8 +93,8 @@ PAGES = [
             ("What you get", ["__INCLUDES__"]),
         ],
         "faqs": [
-            ("Do you offer online personal training in London?", "Yes. Online 1-to-1 personal training with DB's Workouts is available to anyone in London, with 45-minute sessions at £30 each."),
-            ("How much does an online personal trainer cost in London?", "DB's Workouts online sessions cost £30 per 45-minute session, with your workout and nutrition plan in the app and regular check-ins included."),
+            ("Do you offer online personal training in London?", "Yes. Online 1-to-1 personal training with DB's Workouts is available to anyone in London, with 45-minute sessions at £30 each (minimum 4 sessions a month)."),
+            ("How much does an online personal trainer cost in London?", "DB's Workouts online sessions cost £30 per 45-minute session (minimum 4 sessions a month), with your workout and nutrition plan in the app and regular check-ins included."),
             ("Can I train outdoors with Dean instead?", "Yes. Dean also offers outdoor personal training in East London parks and suitable home gardens, with pay-as-you-go sessions from £50."),
             ("Do I need a gym membership or equipment?", "No. Tell Dean what space and equipment you have access to and he builds the plan around it."),
             ("Which parts of London do you cover?", "Online training works anywhere in London. Dean's outdoor sessions are in East London, including Ilford, Stratford, Wanstead, Walthamstow and Romford."),
@@ -108,7 +108,7 @@ PAGES = [
         "kicker": "ONLINE WEIGHT LOSS COACHING",
         "h1": "Online Weight Loss Personal Training",
         "lead": "Practical weight loss coaching, one-to-one and online. A workout and nutrition plan written for you, 45-minute sessions with Dean and regular check-ins to keep you consistent.",
-        "quick": "DB's Workouts offers online weight loss personal training for £30 per 45-minute session. It combines 1-to-1 coaching with a personalised workout and nutrition plan in the DB's Workouts app and regular check-ins. Results vary and are not guaranteed.",
+        "quick": "DB's Workouts offers online weight loss personal training for £30 per 45-minute session (minimum 4 sessions a month). It combines 1-to-1 coaching with a personalised workout and nutrition plan in the DB's Workouts app and regular check-ins. Results vary and are not guaranteed.",
         "photo": ("50% 20%", "ONLINE WEIGHT LOSS COACHING", "Sustainable habits. Real support."),
         "area": {"@type": "Country", "name": "United Kingdom"},
         "sections": [
@@ -122,12 +122,12 @@ PAGES = [
                 "The scales are one measure among several. Talk to Dean about what matters to you, such as body composition, strength, fitness, energy or confidence, and your check-ins track it.",
                 "Nutrition guidance from a personal trainer is general guidance, not medical or dietetic advice. If you have a medical condition or take medication, speak to your GP before changing how you eat or train."]),
             ("What it costs", [
-                "Online sessions are £30 each for 45 minutes, with your plans and check-ins included. See [how much an online personal trainer costs](/online-personal-trainer-cost-uk) or compare with outdoor [weight loss coaching in East London](/weight-loss-personal-trainer-east-london)."]),
+                "Online sessions are £30 each for 45 minutes (minimum 4 sessions a month), with your plans and check-ins included. See [how much an online personal trainer costs](/online-personal-trainer-cost-uk) or compare with outdoor [weight loss coaching in East London](/weight-loss-personal-trainer-east-london)."]),
         ],
         "faqs": [
             ("Do you guarantee a certain amount of weight loss?", "No. Weight loss varies with your starting point, consistency, food habits and other factors. Dean helps you set realistic goals and tracks your progress at your check-ins."),
-            ("Does online weight loss training include a nutrition plan?", "Yes. You get a personalised nutrition plan and workout plan in the DB's Workouts app, with regular check-ins, as part of the £30 per session price."),
-            ("How much does online weight loss coaching cost?", "Online sessions cost £30 per 45-minute session, including your workout and nutrition plans and regular check-ins."),
+            ("Does online weight loss training include a nutrition plan?", "Yes. You get a personalised nutrition plan and workout plan in the DB's Workouts app, with regular check-ins, as part of the £30 per session price (minimum 4 sessions a month)."),
+            ("How much does online weight loss coaching cost?", "Online sessions cost £30 per 45-minute session (minimum 4 sessions a month), including your workout and nutrition plans and regular check-ins."),
             ("Can beginners do online weight loss training?", "Yes. Dean starts with a free consultation call and builds the training at a level that suits your current fitness. You do not need to get fit before starting."),
             ("Do I need gym equipment?", "No. Dean plans your sessions around the space and equipment you have, including bodyweight-only training."),
         ],
@@ -140,7 +140,7 @@ PAGES = [
         "kicker": "ONLINE TRAINING · BEGINNERS WELCOME",
         "h1": "Online Personal Training for Beginners",
         "lead": "New to exercise, or coming back after a break? Start with a supportive 1-to-1 online session at a level that suits you, with a clear plan to follow in between.",
-        "quick": "Beginners are welcome. DB's Workouts online personal training starts with a free consultation call, then 45-minute 1-to-1 sessions at £30 with a workout and nutrition plan in the DB's Workouts app and regular check-ins, all built around your current fitness.",
+        "quick": "Beginners are welcome. DB's Workouts online personal training starts with a free consultation call, then 45-minute 1-to-1 sessions at £30 (minimum 4 sessions a month) with a workout and nutrition plan in the DB's Workouts app and regular check-ins, all built around your current fitness.",
         "photo": ("50% 16%", "ONLINE · BEGINNERS WELCOME", "Start where you are."),
         "area": {"@type": "Country", "name": "United Kingdom"},
         "sections": [
@@ -159,7 +159,7 @@ PAGES = [
             ("Can complete beginners do online personal training?", "Yes. Dean builds each programme around your current fitness and experience, and you do not need to get fit before starting."),
             ("Do I need any equipment as a beginner?", "No. You can start with bodyweight exercises. Tell Dean what you have access to and he builds the plan around it."),
             ("What happens in the free consultation call?", "You talk through your goals, fitness history and any limitations with Dean, and decide whether online personal training suits you."),
-            ("How much does online personal training cost?", "Online 1-to-1 sessions cost £30 per 45-minute session, including your workout and nutrition plan in the app and regular check-ins."),
+            ("How much does online personal training cost?", "Online 1-to-1 sessions cost £30 per 45-minute session (minimum 4 sessions a month), including your workout and nutrition plan in the app and regular check-ins."),
             ("Will I be on my own between sessions?", "No. Your plan is in the DB's Workouts app and regular check-ins keep you on track."),
         ],
     },
@@ -171,7 +171,7 @@ PAGES = [
         "kicker": "ONLINE TRAINING · AT HOME",
         "h1": "Home Workouts With an Online Personal Trainer",
         "lead": "Train at home with a coach, not a video. 1-to-1 online sessions planned around your space and equipment, with a workout and nutrition plan in the app and regular check-ins.",
-        "quick": "You can train at home with DB's Workouts online personal training. Dean Burt plans your 45-minute 1-to-1 sessions, £30 each, around the space and equipment you have, with a workout and nutrition plan in the DB's Workouts app and regular check-ins.",
+        "quick": "You can train at home with DB's Workouts online personal training. Dean Burt plans your 45-minute 1-to-1 sessions, £30 each (minimum 4 sessions a month), around the space and equipment you have, with a workout and nutrition plan in the DB's Workouts app and regular check-ins.",
         "photo": ("50% 22%", "ONLINE · AT HOME", "Your space. Your plan."),
         "area": {"@type": "Country", "name": "United Kingdom"},
         "sections": [
@@ -192,7 +192,7 @@ PAGES = [
             ("Can I really get a good workout at home?", "Yes. Dean plans sessions around your space and equipment, and bodyweight training can be challenging and effective at any level."),
             ("What equipment do I need for online personal training at home?", "None to start. Resistance bands, dumbbells, a kettlebell or a mat can help, and Dean builds the plan around whatever you have."),
             ("Is this a video or a live session with a coach?", "It is 1-to-1 personal training with Dean, in 45-minute online sessions, with your plan in the DB's Workouts app."),
-            ("How much does it cost?", "Online sessions are £30 per 45-minute session, including your workout and nutrition plan and regular check-ins."),
+            ("How much does it cost?", "Online sessions are £30 per 45-minute session (minimum 4 sessions a month), including your workout and nutrition plan and regular check-ins."),
             ("Do I need a lot of space?", "No. A clear area where you can move freely is enough, and Dean can plan exercises around small spaces."),
         ],
     },
@@ -223,7 +223,7 @@ PAGES = [
             ("Can I build strength with online personal training?", "Yes. Dean plans progressive strength training around your goals and the equipment you have, and adjusts it at your regular check-ins."),
             ("Do I need weights at home?", "Not to begin. Dean can start with bodyweight and bands, and you can add dumbbells, a kettlebell or gym access later."),
             ("Will Dean check my technique?", "Yes. Your 45-minute sessions are one-to-one, and Dean coaches how you perform each movement."),
-            ("How much does online strength coaching cost?", "£30 per 45-minute session, including your workout and nutrition plan in the app and regular check-ins."),
+            ("How much does online strength coaching cost?", "£30 per 45-minute session (minimum 4 sessions a month), including your workout and nutrition plan in the app and regular check-ins."),
             ("Is it suitable for beginners?", "Yes. Beginners are welcome, and the training starts at a level that suits you. See [online training for beginners](/online-personal-training-for-beginners)."),
         ],
     },
@@ -251,11 +251,11 @@ PAGES = [
                 "It suits people who want one place for their training and nutrition, with a real coach behind it. Read about [online weight loss coaching](/online-weight-loss-personal-training) or [online strength training](/online-strength-training-coach)."]),
         ],
         "faqs": [
-            ("Is a nutrition plan included in online personal training?", "Yes. You get a personalised nutrition plan and workout plan in the DB's Workouts app as part of online personal training, with 45-minute sessions at £30 each."),
+            ("Is a nutrition plan included in online personal training?", "Yes. You get a personalised nutrition plan and workout plan in the DB's Workouts app as part of online personal training, with 45-minute sessions at £30 each (minimum 4 sessions a month)."),
             ("How do I get my nutrition plan?", "Dean sets you up in the DB's Workouts app and sends you a personal access link by email. Your plans are there."),
             ("Can the plan be adjusted?", "Yes. Regular check-ins let Dean adjust your workout and nutrition plans around your progress and routine."),
             ("Is the nutrition guidance medical advice?", "No. It is general guidance from a personal trainer. For medical conditions or allergies, speak to your GP or a registered dietitian."),
-            ("How much does it cost?", "£30 per 45-minute online session, with your plans and regular check-ins included."),
+            ("How much does it cost?", "£30 per 45-minute online session (minimum 4 sessions a month), with your plans and regular check-ins included."),
         ],
     },
     {
@@ -266,12 +266,12 @@ PAGES = [
         "kicker": "ONLINE PERSONAL TRAINER · PRICING",
         "h1": "How Much Does an Online Personal Trainer Cost?",
         "lead": "A clear breakdown of what online personal training costs with DB's Workouts, what is included, and what to check when you compare coaches.",
-        "quick": "Online 1-to-1 personal training with DB's Workouts costs £30 per 45-minute session. That includes a personalised workout and nutrition plan in the DB's Workouts app and regular check-ins. Training once a week is about £120 over four weeks.",
+        "quick": "Online 1-to-1 personal training with DB's Workouts costs £30 per 45-minute session (minimum 4 sessions a month). That includes a personalised workout and nutrition plan in the DB's Workouts app and regular check-ins. Training once a week is about £120 over four weeks.",
         "photo": ("50% 18%", "ONLINE PERSONAL TRAINER", "Simple, honest pricing."),
         "area": {"@type": "Country", "name": "United Kingdom"},
         "sections": [
             ("DB's Workouts online pricing", [
-                "Online 1-to-1 personal training costs £30 per 45-minute session. You pay per session, so your cost depends on how often you train."]),
+                "Online 1-to-1 personal training costs £30 per 45-minute session (minimum 4 sessions a month). You pay per session, so your cost depends on how often you train."]),
             ("What is included", ["__INCLUDES__"]),
             ("Monthly cost: once or twice a week", [
                 "Training once a week is four sessions over four weeks, which is £120. Training twice a week is eight sessions, which is £240. Talk through the right pace for your goals and budget with Dean in your free consultation call."]),
@@ -281,10 +281,10 @@ PAGES = [
             ("How to compare online personal trainers", [
                 "Ask each coach what is included in the price, whether you train one-to-one, whether they are qualified and registered (look for REPs), and how check-ins work. Dean is a REPs Level 3 certified personal trainer, qualified since 2019, with a 5.0 rating from 70 Google reviews."]),
             ("Online or in person?", [
-                "Online sessions are £30 for 45 minutes. Outdoor sessions in East London are £50 for 60 minutes pay as you go, with blocks of 5, 10 or 15 sessions from £42.50 per session. See the [full pricing page](/pricing)."]),
+                "Online sessions are £30 for 45 minutes (minimum 4 sessions a month). Outdoor sessions in East London are £50 for 60 minutes pay as you go, with blocks of 5, 10 or 15 sessions from £42.50 per session. See the [full pricing page](/pricing)."]),
         ],
         "faqs": [
-            ("How much does an online personal trainer cost in the UK?", "Prices vary by coach. With DB's Workouts, online 1-to-1 personal training costs £30 per 45-minute session, with your workout and nutrition plan in the app and regular check-ins included."),
+            ("How much does an online personal trainer cost in the UK?", "Prices vary by coach. With DB's Workouts, online 1-to-1 personal training costs £30 per 45-minute session (minimum 4 sessions a month), with your workout and nutrition plan in the app and regular check-ins included."),
             ("What is included in the £30 online session?", "A 45-minute 1-to-1 online session with Dean, a personalised workout and nutrition plan in the DB's Workouts app, and regular check-ins."),
             ("Is there a free consultation call?", "Yes. You can talk through your goals with Dean before you start, with no commitment."),
             ("How much is online training once a week?", "One session a week is four sessions over four weeks, which is £120 at £30 per session."),
@@ -295,13 +295,13 @@ PAGES = [
 # ---- extra guides (added 2026-11-20): topical pages, each with its own search intent ----
 _UK = {"@type": "Country", "name": "United Kingdom"}
 _PHOTO = ("50% 18%", "ONLINE PERSONAL TRAINING", "A qualified coach, wherever you are.")
-_Q_PRICE = ("How much does online personal training cost?", "Online 1-to-1 personal training costs £30 per 45-minute session. Your workout and nutrition plan in the DB's Workouts app and your regular check-ins are included.")
+_Q_PRICE = ("How much does online personal training cost?", "Online 1-to-1 personal training costs £30 per 45-minute session (minimum 4 sessions a month). Your workout and nutrition plan in the DB's Workouts app and your regular check-ins are included.")
 _Q_BOOK = ("How do I get started?", "Book a free consultation call through the contact page or message Dean on WhatsApp on 07752 300937. You can talk through your goals before you start.")
 _Q_GUARANTEE = ("Do you guarantee results?", "No. Results depend on your starting point, consistency and habits between sessions. Dean helps you set realistic goals and tracks your progress with regular check-ins.")
 _GET_STARTED = ("How to get started", [
     "Book a free consultation call to talk through your goals, fitness history and any limitations. Dean then sets you up in the DB's Workouts app, sends you a personal access link by email, and you begin your 45-minute sessions. [Book a free consultation call](/contact)."])
 _COST = ("What it costs", [
-    "Online 1-to-1 sessions cost £30 per 45-minute session, and your workout and nutrition plan in the app and regular check-ins are included. Training once a week for four weeks is four sessions, which is £120. The [online personal training cost page](/online-personal-trainer-cost-uk) has more examples."])
+    "Online 1-to-1 sessions cost £30 per 45-minute session (minimum 4 sessions a month), and your workout and nutrition plan in the app and regular check-ins are included. Training once a week for four weeks is four sessions, which is £120. The [online personal training cost page](/online-personal-trainer-cost-uk) has more examples."])
 
 EXTRA = [
     {
@@ -312,7 +312,7 @@ EXTRA = [
         "kicker": "ONLINE PERSONAL TRAINING · BUSY PEOPLE",
         "h1": "Online Personal Training for Busy People",
         "lead": "Train one to one without the commute. 45-minute online sessions, a plan built around the time and equipment you actually have, and check-ins that keep it on track when your week changes.",
-        "quick": "Online personal training suits busy people because there is no travel: you train from home or anywhere with an internet connection. Sessions with Dean Burt are 45 minutes and cost £30, with a workout and nutrition plan in the DB's Workouts app and regular check-ins.",
+        "quick": "Online personal training suits busy people because there is no travel: you train from home or anywhere with an internet connection. Sessions with Dean Burt are 45 minutes and cost £30 (minimum 4 sessions a month), with a workout and nutrition plan in the DB's Workouts app and regular check-ins.",
         "photo": _PHOTO, "area": _UK,
         "sections": [
             ("Training that fits around work and family", [
@@ -342,7 +342,7 @@ EXTRA = [
         "kicker": "ONLINE PERSONAL TRAINING · WOMEN",
         "h1": "Online Personal Training for Women",
         "lead": "Private, one-to-one coaching from home. A plan written around your goals and your fitness level, with a nutrition plan and regular check-ins, and no gym floor to walk onto.",
-        "quick": "Online personal training for women with DB's Workouts is one-to-one coaching with Dean Burt, a REPs Level 3 trainer, from home or wherever you have space. Sessions are 45 minutes and cost £30, with a workout and nutrition plan in the DB's Workouts app. If you would prefer a female trainer in person, Jasmin trains clients in East London.",
+        "quick": "Online personal training for women with DB's Workouts is one-to-one coaching with Dean Burt, a REPs Level 3 trainer, from home or wherever you have space. Sessions are 45 minutes and cost £30 (minimum 4 sessions a month), with a workout and nutrition plan in the DB's Workouts app. If you would prefer a female trainer in person, Jasmin trains clients in East London.",
         "photo": _PHOTO, "area": _UK,
         "sections": [
             ("Train privately, at home, on your terms", [
@@ -371,7 +371,7 @@ EXTRA = [
         "kicker": "ONLINE PERSONAL TRAINING · MEN",
         "h1": "Online Personal Training for Men",
         "lead": "Put structure behind your training. One-to-one coaching, a workout and nutrition plan written for you, and regular check-ins so you can see your progress.",
-        "quick": "Online personal training for men with DB's Workouts is one-to-one coaching with Dean Burt, a REPs Level 3 trainer. Sessions are 45 minutes and cost £30, with a workout and nutrition plan in the DB's Workouts app and regular check-ins, whether you train at home or in a gym.",
+        "quick": "Online personal training for men with DB's Workouts is one-to-one coaching with Dean Burt, a REPs Level 3 trainer. Sessions are 45 minutes and cost £30 (minimum 4 sessions a month), with a workout and nutrition plan in the DB's Workouts app and regular check-ins, whether you train at home or in a gym.",
         "photo": _PHOTO, "area": _UK,
         "sections": [
             ("Structure when you train on your own", [
@@ -400,7 +400,7 @@ EXTRA = [
         "kicker": "ONLINE PERSONAL TRAINING · GYM MEMBERS",
         "h1": "Online Personal Training for Gym Members",
         "lead": "You already pay for the gym. Add a trainer who writes the plan, checks in on your progress and keeps you accountable, without paying for a trainer on the gym floor.",
-        "quick": "Online personal training for gym members with DB's Workouts means Dean Burt, a REPs Level 3 trainer, plans your training around the gym you already use. Sessions are 45 minutes, one to one, and cost £30, with a workout and nutrition plan in the DB's Workouts app and regular check-ins.",
+        "quick": "Online personal training for gym members with DB's Workouts means Dean Burt, a REPs Level 3 trainer, plans your training around the gym you already use. Sessions are 45 minutes, one to one, and cost £30 (minimum 4 sessions a month), with a workout and nutrition plan in the DB's Workouts app and regular check-ins.",
         "photo": _PHOTO, "area": _UK,
         "sections": [
             ("Keep your membership, add a plan", [
@@ -433,7 +433,7 @@ EXTRA = [
         "photo": _PHOTO, "area": _UK,
         "sections": [
             ("The main differences", [
-                "__LIST__:Online: 45-minute 1-to-1 sessions at £30, anywhere in the UK, with a workout and nutrition plan in the app and regular check-ins|In person: 60-minute 1-to-1 outdoor sessions in East London parks or home gardens at £50 pay as you go, or £45 a session on a block of 10|Online: you use the equipment you have, and Dean plans around it|In person: equipment is provided|Pay-as-you-go outdoor sessions do not include the app plans. Online sessions, and outdoor session blocks, do"]),
+                "__LIST__:Online: 45-minute 1-to-1 sessions at £30 (minimum 4 sessions a month), anywhere in the UK, with a workout and nutrition plan in the app and regular check-ins|In person: 60-minute 1-to-1 outdoor sessions in East London parks or home gardens at £50 pay as you go, or £45 a session on a block of 10|Online: you use the equipment you have, and Dean plans around it|In person: equipment is provided|Pay-as-you-go outdoor sessions do not include the app plans. Online sessions, and outdoor session blocks, do"]),
             ("When online personal training suits you", [
                 "Online suits you if you live outside East London, want to train privately at home, have a schedule where travel is the problem, or want one-to-one coaching at a lower cost per session. You need an internet connection, a device and somewhere to train. [See how online training works](/online-personal-training)."]),
             ("When in-person training suits you", [
@@ -445,7 +445,7 @@ EXTRA = [
         ],
         "faqs": [
             ("Is online personal training as good as in person?", "Both are one-to-one coaching with Dean. Online has the same personal attention through video, with your plan in the app. In person has Dean beside you. Which is better depends on where you live and how you like to train."),
-            ("Which is cheaper per session?", "Online is £30 for a 45-minute session. Outdoor pay as you go is £50 for a 60-minute session, and £45 a session on a block of 10 (£450)."),
+            ("Which is cheaper per session?", "Online is £30 for a 45-minute session (minimum 4 sessions a month). Outdoor pay as you go is £50 for a 60-minute session, and £45 a session on a block of 10 (£450)."),
             ("Can I do online training if I live outside East London?", "Yes. Online personal training is available wherever you are, with an internet connection and somewhere to train."),
             ("Can I combine online and in-person sessions?", "Ask Dean on your free consultation call whether a mix would work for you."),
             _Q_BOOK,
@@ -468,7 +468,7 @@ EXTRA = [
                 "It may not suit you if you want a trainer physically beside you, if you need the energy of a group class, or if you will not follow a plan without someone standing next to you. In that case in-person training may be a better fit. [Compare online and in-person training](/online-vs-in-person-personal-training)."]),
             ("What you pay for", [
                 "__LIST__:45-minute 1-to-1 online sessions with Dean Burt, a REPs Level 3 trainer|A personalised workout plan and nutrition plan in the DB's Workouts app|Regular check-ins, so your plan changes as you progress|A free consultation call before you start",
-                "Sessions are £30 each. Four sessions, one a week for a month, are £120."]),
+                "Sessions are £30 each (minimum 4 sessions a month). Four sessions, one a week for a month, are £120."]),
             ("What affects your results", [
                 "Your plan matters, but so does what you do between sessions: how consistently you follow it, your eating and your daily habits. No trainer can guarantee a result, and Dean does not. What he does is set realistic goals, track your progress and adjust the plan when something is not working."]),
             ("How to decide", [
@@ -477,7 +477,7 @@ EXTRA = [
         "faqs": [
             ("Is online personal training worth the money?", "It can be if you want a plan, accountability and a qualified coach. It may not be if you want a trainer beside you or a group class. The free consultation call helps you decide."),
             ("Is online personal training better than an app?", "An app gives you a plan. With DB's Workouts the coaching comes from Dean in one-to-one sessions, and the app is where your workout and nutrition plan live."),
-            ("How much does it cost?", "£30 per 45-minute session, including your workout and nutrition plan in the app and regular check-ins."),
+            ("How much does it cost?", "£30 per 45-minute session (minimum 4 sessions a month), including your workout and nutrition plan in the app and regular check-ins."),
             _Q_GUARANTEE, _Q_BOOK,
         ],
     },
@@ -489,7 +489,7 @@ EXTRA = [
         "kicker": "ONLINE PERSONAL TRAINING · WHAT TO EXPECT",
         "h1": "What to Expect From Online Personal Training",
         "lead": "From the first conversation to your first session: what happens, what you need and what comes after.",
-        "quick": "Online personal training with DB's Workouts starts with a free consultation call, then Dean Burt sets you up in the DB's Workouts app with a personal link sent by email. You train in 45-minute one-to-one sessions that cost £30 each, and regular check-ins keep your plan on track.",
+        "quick": "Online personal training with DB's Workouts starts with a free consultation call, then Dean Burt sets you up in the DB's Workouts app with a personal link sent by email. You train in 45-minute one-to-one sessions that cost £30 each (minimum 4 sessions a month), and regular check-ins keep your plan on track.",
         "photo": _PHOTO, "area": _UK,
         "sections": [
             ("Step 1: the free consultation call", [
@@ -501,7 +501,7 @@ EXTRA = [
             ("Your sessions", [
                 "Each session is 45 minutes and just you and Dean, with no group. It is built around the goals and information you gave on your consultation call, and Dean talks you through the training and coaches how you move."]),
             ("After the first session", [
-                "Regular check-ins give you the chance to say how training is going, and your plan is adjusted as you progress. Sessions are £30 each. [See how online personal training works](/online-personal-training)."]),
+                "Regular check-ins give you the chance to say how training is going, and your plan is adjusted as you progress. Sessions are £30 each (minimum 4 sessions a month). [See how online personal training works](/online-personal-training)."]),
         ],
         "faqs": [
             ("What happens on the free consultation call?", "You talk through your goals, fitness history and any limitations with Dean. There is no commitment."),
@@ -519,7 +519,7 @@ EXTRA = [
         "kicker": "ONLINE PERSONAL TRAINER · NEAR ME",
         "h1": "Online Personal Trainer Near Me",
         "lead": "With online personal training, your trainer is as near as your phone or laptop. One-to-one coaching from wherever you live, and in person too if you are in East London.",
-        "quick": "An online personal trainer is near you wherever you have an internet connection. Dean Burt of DB's Workouts offers 45-minute one-to-one online sessions for £30 anywhere in the UK, with a workout and nutrition plan in the app. If you live in East London you can also train with him in person outdoors.",
+        "quick": "An online personal trainer is near you wherever you have an internet connection. Dean Burt of DB's Workouts offers 45-minute one-to-one online sessions for £30 anywhere in the UK (minimum 4 sessions a month), with a workout and nutrition plan in the app. If you live in East London you can also train with him in person outdoors.",
         "photo": _PHOTO, "area": _UK,
         "sections": [
             ("Near you means wherever you are", [
@@ -552,12 +552,12 @@ HUB_PAGE = {
     "desc": "Online 1-to-1 personal training with Dean Burt: 45-minute sessions for £30, plus a workout and nutrition plan in the DB's Workouts app and regular check-ins. Free consultation call.",
     "kicker": "ONLINE 1-TO-1 · WITH DEAN BURT",
     "h1": "Online Personal Training",
-    "lead": "One-to-one coaching in 45-minute online sessions, with a personalised workout and nutrition plan in the DB's Workouts app and regular check-ins. Train wherever you are, for £30 a session.",
-    "quick": "Online personal training with DB's Workouts is 1-to-1 coaching with Dean Burt, a REPs Level 3 personal trainer. Sessions are 45 minutes and cost £30, and include a personalised workout and nutrition plan in the DB's Workouts app and regular check-ins.",
+    "lead": "One-to-one coaching in 45-minute online sessions, with a personalised workout and nutrition plan in the DB's Workouts app and regular check-ins. Train wherever you are, for £30 a session (minimum 4 sessions a month).",
+    "quick": "Online personal training with DB's Workouts is 1-to-1 coaching with Dean Burt, a REPs Level 3 personal trainer. Sessions are 45 minutes and cost £30 (minimum 4 sessions a month), and include a personalised workout and nutrition plan in the DB's Workouts app and regular check-ins.",
     "photo": ("50% 18%", "DB'S WORKOUTS · ONLINE COACHING", "Your coach. Your plan. Wherever you are."),
     "area": {"@type": "Country", "name": "United Kingdom"},
     "faqs": [
-        ("How much does online personal training cost?", "Online 1-to-1 personal training costs £30 per 45-minute session. Your workout and nutrition plan in the DB's Workouts app and your regular check-ins are included."),
+        ("How much does online personal training cost?", "Online 1-to-1 personal training costs £30 per 45-minute session (minimum 4 sessions a month). Your workout and nutrition plan in the DB's Workouts app and your regular check-ins are included."),
         ("Is online training a class or one-to-one?", "It is one-to-one. Every session is just you and Dean, so the session is built around your goals, your fitness level and the equipment you have, with no group classes."),
         ("What is included with online personal training?", "You get 45-minute 1-to-1 online sessions with Dean Burt, a personalised workout plan and nutrition plan in the DB's Workouts app, and regular check-ins to keep you on track."),
         ("How do I get my workout and nutrition plan?", "Dean sets you up in the DB's Workouts app and sends you a personal access link by email. Your workout and nutrition plan live there, so you can follow them between sessions."),
@@ -571,7 +571,7 @@ HUB_PAGE = {
 PRICE_CARDS = (
     '<div class="seo-prices"><article><p class="seo-kicker">TRAIN ONLINE</p><h3>Online 1-to-1 session</h3>'
     '<p class="seo-price">£30<span> / 45-min session</span></p>'
-    '<p>Includes your workout and nutrition plan in the app and regular check-ins.</p>'
+    '<p>Minimum 4 sessions a month. Includes your workout and nutrition plan in the app and regular check-ins. Plan only, with no sessions: £60 a month.</p>'
     '<a href="/contact" class="seo-text-link">Book a free consultation call ↗</a></article>'
     '<article><p class="seo-kicker">PREFER IN PERSON?</p><h3>Outdoor pay as you go</h3>'
     '<p class="seo-price">£50<span> / 60-min session</span></p>'
@@ -746,7 +746,7 @@ def common_top(page, hub=False):
 <p class="seo-note">{note}</p></div>
 <figure class="seo-hero-photo"><img src="/pics/optimized/dean-portrait.webp" alt="Dean Burt, REPs Level 3 personal trainer at DB’s Workouts" width="599" height="800" fetchpriority="high" decoding="async" style="object-position:{pos}"><figcaption><span>{escape(cap_k)}</span><strong>{escape(cap_s)}</strong></figcaption></figure>
 </div></section>
-<div class="seo-trust"><div class="seo-wrap"><a href="/testimonials"><b>5.0 ★★★★★</b><span>70 Google reviews</span></a><span><b>£30 a session</b>45-minute 1-to-1 online</span><span><b>Plans in the app</b>Workout and nutrition, with check-ins</span><span><b>Free consultation call</b>A conversation with Dean</span></div></div>
+<div class="seo-trust"><div class="seo-wrap"><a href="/testimonials"><b>5.0 ★★★★★</b><span>70 Google reviews</span></a><span><b>£30 a session</b>45-minute 1-to-1 online</span><span><b>Plan only £60/month</b>Workout and nutrition, no sessions</span><span><b>Free consultation call</b>A conversation with Dean</span></div></div>
 <div class="seo-wrap seo-content" id="overview"><aside class="seo-quick"><h2>Quick answer</h2><p>{text(page["quick"])}</p></aside>
 '''
 

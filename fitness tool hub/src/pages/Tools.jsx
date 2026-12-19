@@ -58,16 +58,18 @@ function ToolCard({ tool }) {
     );
   }
 
+  const Card = tool.external ? "a" : Link;
+  const target = tool.external ? { href: tool.href } : { to: tool.href };
   return (
-    <Link
-      to={tool.href}
+    <Card
+      {...target}
       className="tool-directory-card group rounded-2xl border border-zinc-800 bg-zinc-900/70 p-5 transition-colors hover:border-[#B30018]/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B30018]"
     >
       {content}
       <span className="tool-card-link mt-5 inline-flex text-sm font-bold text-[#D0182E] transition-colors group-hover:text-white">
         Open tool
       </span>
-    </Link>
+    </Card>
   );
 }
 

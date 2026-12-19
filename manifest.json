@@ -1,8 +1,8 @@
 {
-  "name": "DB's Workouts — AI Plans",
-  "short_name": "DB's AI Plans",
-  "description": "Free and AI-powered workout & nutrition plans by Dean Burt, REPs certified East London personal trainer.",
-  "start_url": "/ai-plans",
+  "name": "DB's Workouts",
+  "short_name": "DB's Workouts",
+  "description": "Personal training, sports massage and free fitness tools by Dean Burt, REPs certified East London personal trainer.",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#050810",

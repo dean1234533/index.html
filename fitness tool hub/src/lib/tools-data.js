@@ -1,4 +1,4 @@
-import { Activity, Calculator, ClipboardList, Droplets, Flame, Map, Route, Ruler, Scale, Target, TrendingUp } from "lucide-react";
+import { Activity, Calculator, ClipboardList, Droplets, Dumbbell, Flame, Map, Route, Ruler, Scale, Target, TrendingUp } from "lucide-react";
 
 export const TOOLS_DATA = [
   {
@@ -97,6 +97,16 @@ export const TOOLS_DATA = [
     description: "Get a full weekly training schedule and daily nutrition blueprint — free, no login.",
     href: "/tools/workout-plan-generator",
     icon: ClipboardList,
+    category: "training",
+    active: true,
+  },
+  {
+    id: "free-workout-plan",
+    name: "Free Workout Plan",
+    description: "Your free personalised weekly workout and nutrition plan, built by Dean, REPs Level 3 personal trainer.",
+    href: "/free-workout-plan",
+    external: true, // a separate page on the main site, so it is opened with a full page load, not the hub's router
+    icon: Dumbbell,
     category: "training",
     active: true,
   },

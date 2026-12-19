@@ -1,6 +1,5 @@
-var CACHE = 'dbworkouts-v1';
+var CACHE = 'dbworkouts-v2';
 var PRECACHE = [
-  '/ai-plans',
   '/manifest.json',
   '/Styles/navbar.css',
   '/Script/navbar.js',

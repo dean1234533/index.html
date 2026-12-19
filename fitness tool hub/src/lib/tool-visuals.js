@@ -10,6 +10,7 @@ const PHOTOS = {
   'calorie-burn-calculator': '/pics/optimized/training-7856.webp',
   'outdoor-workout-generator': '/pics/optimized/training-7860.webp',
   'workout-plan-generator': '/pics/optimized/training-7858.webp',
+  'free-workout-plan': '/pics/optimized/training-8096.webp',
   tools: '/pics/optimized/training-7933.webp',
 };
 

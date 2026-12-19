@@ -2,8 +2,8 @@
 /tools/*                    /tools/index.html           200
 
 # AI coaching now lives in the app. Keep old bookmarks and search results valid.
-/ai-plans                   https://app.dbworkouts.co.uk/ 301
-/ai-plans.html              https://app.dbworkouts.co.uk/ 301
+/ai-plans                   /online-personal-training 301
+/ai-plans.html              /online-personal-training 301
 
 # Old blog_post URL (underscore) → new blog-post (hyphen)
 /blog_post                  /blog-post                  301
@@ -26,14 +26,14 @@
 /Terms-and-conditions       /terms-and-conditions       301
 
 # Previously removed pages — send to closest relevant page to fix 404s
-/smart-life-app             https://app.dbworkouts.co.uk/                   301
-/smart-app                 https://app.dbworkouts.co.uk/ 301
-/smart-app.html            https://app.dbworkouts.co.uk/ 301
+/smart-life-app             /online-personal-training                   301
+/smart-app                 /online-personal-training 301
+/smart-app.html            /online-personal-training 301
 /clothing                   /about                      301
 /DeanTBStudio               /blog-post                  301
 /deantbstudio               /blog-post                  301
 /shop                       /blog-post                  301
-/smart-life                 https://app.dbworkouts.co.uk/                   301
+/smart-life                 /online-personal-training                   301
 /plans                      /pricing                    301
 /services                   /pricing                    301
 /fitness-tools              /tools                      301
