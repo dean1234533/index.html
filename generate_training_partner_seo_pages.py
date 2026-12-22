@@ -144,7 +144,7 @@ def wire(areas, kws):
             sm = sm.replace('</urlset>', f'  <url><loc>{u}</loc><lastmod>{G.TODAY}</lastmod></url>\n</urlset>', 1)
     (ROOT / 'sitemap.xml').write_text(sm)
     block = '\n## Find a Training Partner pages\n' + ''.join(f'- [{n}]({BASE}{s}): Register free to find a training partner and share the cost of pair personal training (£37.50 each per session). No match guaranteed.\n' for s, n in [(a, f'Find a Training Partner in {n}') for a, n in areas] + kws)
-    for f in ('llms-full.txt',):
+    for f in ('llms.txt', 'llms-full.txt'):
         t = (ROOT / f).read_text()
         if '## Find a Training Partner pages' not in t:
             (ROOT / f).write_text(t.rstrip('\n') + '\n' + block)

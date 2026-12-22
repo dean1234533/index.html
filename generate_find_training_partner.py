@@ -21,7 +21,7 @@ FAQ = [
  ("Will you match me automatically?", "No. The matching tool only suggests possible pairs. Dean reviews every suggestion and nothing is confirmed until you and your partner have both accepted the match and the price."),
  ("What happens if my partner cancels or stops?", "You go back to the front of the waiting list and your price per session stays the same. We will never charge you a higher price just because your partner stopped."),
  ("How do you decide who I am matched with?", "We look at where you live, the days and times you can train, your goals, your fitness level and how often you want to train. Your travel distance, your preference for a partner's gender and a shared time to train are always respected."),
- ("Can I withdraw and have my details deleted?", "Yes. Every email we send has a link to withdraw, which erases your personal details. You can also ask us on WhatsApp or email."),
+ ("Can I withdraw and have my details deleted?", "Yes. Every email we send has a link to withdraw, which erases your matching registration and history. Established client, health and financial records are reviewed separately for legal, insurance and accounting retention. Contact Dean about those records. You can also ask us on WhatsApp or email."),
  ("Do I need to be experienced?", "No. Beginners are welcome. We try to pair people with a similar fitness level, and sessions can be adapted to each person."),
  ("Where do sessions take place?", "Outdoors in local East London parks, with the equipment provided. Tell us your postcode and how far you are willing to travel."),
 ]
@@ -80,9 +80,10 @@ FORM = f'''<div id="tp-form-wrap">
   var f=document.getElementById('tp-form'),m=document.getElementById('tp-msg'); if(!f)return;
   var API='https://coach.dbworkouts.co.uk/api/public/training-partners',t0=Date.now(),sid=t0.toString(36)+Math.random().toString(36).slice(2,10);
   function vals(n){{return Array.prototype.map.call(f.querySelectorAll('input[name='+n+']:checked'),function(x){{return x.value;}});}}
-  function show(text,ok){{m.style.display='block';m.style.color=ok?'#25D366':'#ff5a6e';m.textContent=text;}}
+  function show(text,ok){{m.style.display='block';m.style.color=ok?'#25D366':'#ff5a6e';m.textContent=text;m.tabIndex=-1;m.focus();}}
   f.addEventListener('submit',function(e){{
     e.preventDefault();
+    if(!f.checkValidity()){{f.reportValidity();return;}}
     var b=f.querySelector('button[type=submit]'),g=function(n){{return (f.elements[n]&&f.elements[n].value||'').trim();}};
     var body={{submissionId:sid,startedAt:t0,hp_check:g('hp_check'),name:g('name'),email:g('email'),phone:g('phone'),age:Number(g('age')),gender:g('gender'),genderPref:g('genderPref'),postcode:g('postcode'),area:g('area'),maxMiles:Number(g('maxMiles')),goals:vals('goals'),goalsNote:g('goalsNote'),level:g('level'),sessionsPerWeek:Number(g('sessionsPerWeek')),days:vals('days'),times:vals('times'),notes:g('notes'),consent:f.elements.consent.checked,source:'website '+location.pathname}};
     if(!body.name||!body.email||!body.phone||!body.postcode){{show('Please fill in your name, email, phone and postcode.',false);return;}}
@@ -130,7 +131,7 @@ def main_html():
 <section class="seo-section"><h2>What it costs</h2>
 <p>Pair sessions are for two people and cost &pound;75 per session at pay as you go, so each person pays <strong>&pound;37.50</strong>. A one-to-one pay-as-you-go session is &pound;50. You each pay your own share separately, and you see the price before you agree to anything. If your partner cancels, your price does not go up. DB&rsquo;s Workouts does not offer free trial sessions. See the <a href="/pricing">full prices</a> or read about <a href="/pair-personal-training-east-london">pair personal training</a>.</p></section>
 <section class="seo-section"><h2>Your details stay private</h2>
-<p>We never put your name, number, email or exact location in front of a possible partner. We describe the match, you decide, and contact details are only shared if you both agree. You can withdraw and have your details erased at any time. Read our <a href="/privacy-policy">privacy policy</a>.</p></section>
+<p>We never put your name, number, email or exact location in front of a possible partner. We describe the match, you decide, and contact details are only shared if you both agree. You can withdraw and erase your matching registration and history at any time. Established client, health and financial records are reviewed separately. Read our <a href="/privacy-policy">privacy policy</a>.</p></section>
 <section class="seo-section">{FORM}</section>
 <section class="seo-section seo-faq-section"><div class="seo-faq"><h2>Your questions answered</h2>{faq}</div></section>
 <section class="seo-section"><div class="info-block"><h2>Explore your training options</h2><div class="areas-grid"><a class="area-pill" href="/pair-personal-training-east-london">Pair Personal Training</a> <a class="area-pill" href="/pricing">Pricing</a> <a class="area-pill" href="/personal-trainer-east-london-areas">Areas we cover</a> <a class="area-pill" href="/personal-training-for-beginners-east-london">Beginner Personal Training</a> <a class="area-pill" href="/boxing-fitness-east-london">Boxing Fitness</a> <a class="area-pill" href="/refer-a-friend">Refer a Friend</a> <a class="area-pill" href="/contact">Contact Dean</a></div></div></section>
