@@ -9,12 +9,11 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 URL = 'https://dbworkouts.co.uk/find-a-training-partner'
 TITLE = "Find a Training Partner in East London | Share the Cost | DB's Workouts"
-DESC = ("Register free to find a training partner in East London. Share the cost of pair personal training "
-        "(£37.50 each per session at the £75 pair price), train with someone at a similar level, and stay motivated. No match is guaranteed.")
-TODAY = '2026-12-19'
+DESC = "Find a training partner in East London. Register for £37.50 per person, your half of a £75 pair session. Coached outdoors. No match guaranteed."
+TODAY = '2026-12-23'
 
 FAQ = [
- ("Is it free to register?", "Yes. Registering costs nothing and you do not pay anything until you and a partner have both agreed to train together. We cannot guarantee a match, but we will contact you when a potential one becomes available."),
+ ("How much does registration cost?", "Registration is £37.50 per person, covering your half of a £75 pair session. It is not an extra fee on top of your half of that session. We cannot guarantee a match, but we will contact you when a potential one becomes available."),
  ("How much do I pay?", "Pair sessions are £75 per session for two people at pay as you go, so each person's share is £37.50. A one-to-one pay-as-you-go session is £50. Each person pays their own share separately, and the price is shown to you before you agree to anything."),
  ("Does DB's Workouts offer free trial sessions?", "No. DB's Workouts does not offer free trial sessions. You can have a free consultation call, which is a conversation about your goals rather than a training session."),
  ("Who sees my details?", "Only DB's Workouts. Your name, phone number, email and location are never shared with a possible partner unless you say yes. When we suggest a match we describe it without your details, and you choose whether to go ahead."),
@@ -26,7 +25,7 @@ FAQ = [
  ("Where do sessions take place?", "Outdoors in local East London parks, with the equipment provided. Tell us your postcode and how far you are willing to travel."),
 ]
 
-HOW = [("Register", "Register free with your goals, where you live and when you can train."), ("We look for a match", "We compare location, availability, goals, fitness level and sessions per week."), ("Dean reviews it", "Every suggested match is reviewed by Dean. Nothing is automatic."), ("Get a private link", "You see the possible partner described without names or contact details, plus the price per session."), ("Accept or decline", "Each person answers on their own. Declining does not affect your place on the list."), ("Confirm trainer and time", "If you both accept and agree the price, we confirm a trainer, time and place.")]
+HOW = [("Register", "Register for £37.50 (your half of a £75 pair session) with your goals, where you live and when you can train."), ("We look for a match", "We compare location, availability, goals, fitness level and sessions per week."), ("Dean reviews it", "Every suggested match is reviewed by Dean. Nothing is automatic."), ("Get a private link", "You see the possible partner described without names or contact details, plus the price per session."), ("Accept or decline", "Each person answers on their own. Declining does not affect your place on the list."), ("Confirm trainer and time", "If you both accept and agree the price, we confirm a trainer, time and place.")]
 
 BENEFITS = [
  ("Share the cost", "Pair sessions are £75 for two, so you pay £37.50 each per session instead of £50 on your own."),
@@ -45,7 +44,7 @@ TIMES = [('morning','Morning (before 12)'),('afternoon','Afternoon (12-5)'),('ev
 
 FORM = f'''<div id="tp-form-wrap">
 <h2 id="register">Find My <span class="redText">Training Partner</span></h2>
-<p>Registering is free and there is nothing to pay. Tell us about you and when you can train, and we will look for a suitable training partner.</p>
+<p>Registration costs £37.50 per person, covering your half of a £75 pair session. Tell us about you and when you can train, and we will look for a suitable training partner.</p>
 <form id="tp-form" novalidate>
  <fieldset><legend>About you</legend>
   <div class="tp-row"><label class="tp-f">Full name *<input type="text" name="name" required autocomplete="name" maxlength="100"></label>
@@ -72,7 +71,7 @@ FORM = f'''<div id="tp-form-wrap">
  <div class="tp-hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="hp_check" tabindex="-1" autocomplete="off"></label></div>
  <label class="tp-check"><input type="checkbox" name="consent" required><span>I agree to DB's Workouts using my details to look for a training partner and contact me, as explained in the <a href="/privacy-policy" target="_blank" rel="noopener">privacy policy</a>. My details will not be shared with a partner unless I say yes. I am 18 or over.</span></label>
  <button type="submit">Find My Training Partner</button>
- <small>Free to register. We cannot guarantee a match. DB's Workouts does not offer free trial sessions.</small>
+ <small>£37.50 registration. We cannot guarantee a match. DB's Workouts does not offer free trial sessions.</small>
 </form>
 <p id="tp-msg" role="status" aria-live="polite"></p>
 <script>
@@ -109,7 +108,7 @@ def main_html():
     benefits = ''.join(f'<article><h3>{t}</h3><p>{d}</p></article>' for t, d in BENEFITS)
     faq = ''.join(f'<details><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>' for q, a in FAQ)
     steps = ''.join(f'<li>{s}</li>' for s in [
-        '<strong>Register</strong> with your goals, where you live and when you can train. It is free.',
+        '<strong>Register</strong> with your goals, where you live and when you can train. Registration is £37.50, covering your half of a £75 pair session.',
         '<strong>We look for a match</strong> using location, availability, goals, fitness level and how often you want to train.',
         '<strong>Dean reviews it.</strong> Nothing happens automatically.',
         '<strong>You get a private link</strong> describing the possible partner without names or contact details, and the price per session.',
@@ -119,12 +118,12 @@ def main_html():
     return f'''<main id="main-content" class="seo-page">
 <section class="seo-hero"><div class="seo-wrap seo-hero-grid">
 <div><p class="seo-kicker">PAIR PERSONAL TRAINING &middot; EAST LONDON</p><h1>Find a Training Partner. Share the Cost. <span class="redText">Reach Your Goals.</span></h1>
-<p class="seo-lead">Want to train with someone but do not have anyone to train with? Register free and we will look for a training partner who fits your location, schedule, goals and fitness level. Each of you pays your own share of a pair session.</p>
+<p class="seo-lead">Want to train with someone but do not have anyone to train with? Register for £37.50 (your half of a £75 pair session) and we will look for a training partner who fits your location, schedule, goals and fitness level. Each of you pays your own share of a pair session.</p>
 <div class="seo-actions"><a class="db-btn db-btn-primary" href="#register">Find My Training Partner</a><a class="seo-text-link" href="#how-it-works">How it works</a></div>
-<p class="seo-note">Free to register &middot; No match guaranteed &middot; Your details stay private</p></div>
+<p class="seo-note">£37.50 registration &middot; No match guaranteed &middot; Your details stay private</p></div>
 <figure class="seo-hero-photo"><img src="/pics/IMG_7911_SnapseedCopy.jpg" alt="Two clients training together on exercise mats in an East London park" fetchpriority="high" decoding="async" width="585" height="329"><figcaption><span>DB&rsquo;S WORKOUTS &middot; OUTDOORS, TOGETHER</span><strong>Good company. A shared goal.</strong></figcaption></figure>
 </div></section>
-<div class="seo-trust"><div class="seo-wrap"><a href="/testimonials"><b>5.0 &#9733;&#9733;&#9733;&#9733;&#9733;</b><span>70 Google reviews</span></a><span><b>Since 2019</b>Qualified personal trainer</span><span><b>&pound;37.50 each</b>Per pair session</span><span><b>Free to register</b>No payment to join the list</span></div></div>
+<div class="seo-trust"><div class="seo-wrap"><a href="/testimonials"><b>5.0 &#9733;&#9733;&#9733;&#9733;&#9733;</b><span>70 Google reviews</span></a><span><b>Since 2019</b>Qualified personal trainer</span><span><b>&pound;37.50 each</b>Per pair session</span><span><b>£37.50 registration</b>Your half of a £75 pair session</span></div></div>
 <div class="seo-wrap seo-content">
 <section class="seo-section"><h2>Why train with a partner?</h2><div class="tp-benefits">{benefits}</div></section>
 <section class="seo-section" id="how-it-works"><h2>How it works</h2><ol class="tp-steps">{steps}</ol></section>
@@ -135,7 +134,7 @@ def main_html():
 <section class="seo-section">{FORM}</section>
 <section class="seo-section seo-faq-section"><div class="seo-faq"><h2>Your questions answered</h2>{faq}</div></section>
 <section class="seo-section"><div class="info-block"><h2>Explore your training options</h2><div class="areas-grid"><a class="area-pill" href="/pair-personal-training-east-london">Pair Personal Training</a> <a class="area-pill" href="/pricing">Pricing</a> <a class="area-pill" href="/personal-trainer-east-london-areas">Areas we cover</a> <a class="area-pill" href="/personal-training-for-beginners-east-london">Beginner Personal Training</a> <a class="area-pill" href="/boxing-fitness-east-london">Boxing Fitness</a> <a class="area-pill" href="/refer-a-friend">Refer a Friend</a> <a class="area-pill" href="/contact">Contact Dean</a></div></div></section>
-<section class="seo-final"><p class="seo-kicker">LET&rsquo;S GET STARTED</p><h2>Better together.</h2><p>Register in two minutes and we will do the looking. Prefer to talk first? Book a free consultation call with Dean.</p><div class="seo-actions"><a class="db-btn db-btn-primary" href="#register">Find My Training Partner</a><a class="seo-text-link" href="https://wa.me/447752300937">Message Dean on WhatsApp</a></div><p class="seo-note">Free to register &middot; No commitment</p></section>
+<section class="seo-final"><p class="seo-kicker">LET&rsquo;S GET STARTED</p><h2>Better together.</h2><p>Register in two minutes and we will do the looking. Prefer to talk first? Book a free consultation call with Dean.</p><div class="seo-actions"><a class="db-btn db-btn-primary" href="#register">Find My Training Partner</a><a class="seo-text-link" href="https://wa.me/447752300937">Message Dean on WhatsApp</a></div><p class="seo-note">£37.50 registration &middot; Your half of a £75 pair session</p></section>
 </div></main>'''
 
 def schema():
@@ -144,7 +143,7 @@ def schema():
         {"@type": "Service", "@id": URL + "#service", "name": "Find a Training Partner", "serviceType": "Pair Personal Training", "description": DESC, "url": URL,
          "provider": {"@type": "LocalBusiness", "@id": "https://dbworkouts.co.uk/#business", "name": "DB's Workouts", "url": "https://dbworkouts.co.uk/"}, "areaServed": {"@type": "Place", "name": "East London"}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dbworkouts.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Pair Personal Training", "item": "https://dbworkouts.co.uk/pair-personal-training-east-london"}, {"@type": "ListItem", "position": 3, "name": "Find a Training Partner", "item": URL}]},
-        {"@type": "HowTo", "name": "How to find a training partner with DB's Workouts", "description": "Register free, get matched with care, and accept or decline on your own.", "step": [{"@type": "HowToStep", "position": i + 1, "name": n, "text": t2} for i, (n, t2) in enumerate(HOW)]},
+        {"@type": "HowTo", "name": "How to find a training partner with DB's Workouts", "description": "Register for £37.50 (your half of a £75 pair session), get matched with care, and accept or decline on your own.", "step": [{"@type": "HowToStep", "position": i + 1, "name": n, "text": t2} for i, (n, t2) in enumerate(HOW)]},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]},
     ]}, ensure_ascii=False)
 
@@ -179,14 +178,14 @@ def add_after(path, marker_re, line, check):
 
 def wire():
     add_after('sitemap.xml', r'  <url><loc>https://dbworkouts.co.uk/pair-personal-training-east-london</loc>.*?</url>\n', f'  <url><loc>{URL}</loc><lastmod>{TODAY}</lastmod></url>\n', URL)
-    line = f'- [Find a Training Partner]({URL}): Register free to find a training partner in East London and share the cost of pair personal training (£37.50 each per session at the £75 pair price). No match is guaranteed and details are never shared without consent.\n'
+    line = f'- [Find a Training Partner]({URL}): Register for £37.50 (your half of a £75 pair session) to find a training partner in East London and share the cost of pair personal training (£37.50 each per session at the £75 pair price). No match is guaranteed and details are never shared without consent.\n'
     for f in ('llms.txt', 'llms-full.txt'):
         add_after(f, r'- \[Pair Personal Training\]\(https://dbworkouts.co.uk/pair-personal-training-east-london\):.*\n', line, URL)
     # homepage: promo band after the training section, and a link in the "more ways" row
     idx = ROOT / 'index.html'
     t = idx.read_text()
     if 'tp-promo' not in t:
-        promo = '''<section class="tp-promo" aria-labelledby="tp-heading"><div class="tp-promo-inner"><div><span class="eyebrow">TRAIN TOGETHER</span><h2 id="tp-heading">Find a training partner.<br><span>Share the cost.</span></h2><p>No one to train with? Register free and we will look for someone who fits your location, schedule, goals and fitness level. You each pay your own share of a pair session. No match is guaranteed, and your details are never shared without your say-so.</p><a class="tp-btn" href="/find-a-training-partner#register">Find My Training Partner</a></div><ul><li>&pound;37.50 each<small>per pair session, instead of &pound;50 on your own</small></li><li>Matched with care<small>location, times, goals and fitness level</small></li><li>You decide<small>nothing is confirmed until you both say yes</small></li></ul></div></section>
+        promo = '''<section class="tp-promo" aria-labelledby="tp-heading"><div class="tp-promo-inner"><div><span class="eyebrow">TRAIN TOGETHER</span><h2 id="tp-heading">Find a training partner.<br><span>Share the cost.</span></h2><p>No one to train with? Register for £37.50 (your half of a £75 pair session) and we will look for someone who fits your location, schedule, goals and fitness level. You each pay your own share of a pair session. No match is guaranteed, and your details are never shared without your say-so.</p><a class="tp-btn" href="/find-a-training-partner#register">Find My Training Partner</a></div><ul><li>&pound;37.50 each<small>per pair session, instead of &pound;50 on your own</small></li><li>Matched with care<small>location, times, goals and fitness level</small></li><li>You decide<small>nothing is confirmed until you both say yes</small></li></ul></div></section>
 '''
         t = t.replace('<section class="section about-section" data-reveal>', promo + '<section class="section about-section" data-reveal>', 1)
         t = t.replace('<a href="/pair-personal-training-east-london">Pair training</a>', '<a href="/pair-personal-training-east-london">Pair training</a><a href="/find-a-training-partner">Find a training partner</a>', 1)
@@ -204,7 +203,7 @@ def wire():
     pp = ROOT / 'pair-personal-training-east-london.html'
     t = pp.read_text()
     if '/find-a-training-partner' not in t:
-        t = t.replace('<section class="seo-section"><h2>Different starting points, personal coaching</h2>', '<section class="seo-section"><h2>No one to train with?</h2> <p>Do not have a friend or partner to bring? <a href="/find-a-training-partner">Register to find a training partner</a>. It is free to register, we look for someone at a similar level near you, and nothing is confirmed until you both agree.</p></section> <section class="seo-section"><h2>Different starting points, personal coaching</h2>', 1)
+        t = t.replace('<section class="seo-section"><h2>Different starting points, personal coaching</h2>', '<section class="seo-section"><h2>No one to train with?</h2> <p>Do not have a friend or partner to bring? <a href="/find-a-training-partner">Register to find a training partner</a>. Registration is £37.50 per person, covering your half of a £75 pair session; we look for someone at a similar level near you, and nothing is confirmed until you both agree.</p></section> <section class="seo-section"><h2>Different starting points, personal coaching</h2>', 1)
         pp.write_text(t)
     # pricing page: pointer under the pair block
     pr = ROOT / 'pricing.html'
